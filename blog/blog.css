@@ -1,0 +1,34 @@
+/* 보스조슈아영어학원 블로그 — 홈페이지(homepage_v2) 색·글꼴에 맞춘 공통 스타일
+   blog-auto가 매일 만드는 글(YYYY-MM-DD-slug.html)과 목록(index.html)이 함께 쓴다. */
+:root{
+  --navy:#1B2A4A; --navy-900:#121D35; --navy-500:#3A4F7A;
+  --gold:#C8A24B; --gold-text:#876619;
+  --ink:#1F2633; --body:#3D4655; --muted:#5A6475; --line:#E3E7EE; --bg-alt:#F7F8FA;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",sans-serif;
+}
+body{font-family:var(--font)!important;color:var(--body)!important;max-width:none!important;margin:0!important;padding:0!important;background:#fff;line-height:1.8;word-break:keep-all}
+.blog-top{background:var(--navy);color:#fff}
+.blog-top-in{max-width:760px;margin:0 auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.blog-top a{color:#fff;text-decoration:none;font-weight:700}
+.blog-top .brand small{display:block;font-size:11px;letter-spacing:.12em;color:#E3C77F;font-weight:600}
+.blog-top nav a{font-size:15px;margin-left:18px;opacity:.9}
+.blog-top nav a:hover{opacity:1;text-decoration:underline}
+article,.blog-list{max-width:760px;margin:0 auto;padding:32px 18px 56px}
+article h1,.blog-list h1{color:var(--ink);font-size:1.75rem;line-height:1.4;letter-spacing:-.01em}
+article h2{color:var(--ink);border-left-color:var(--gold)!important}
+article h3{color:var(--ink)}
+article .summary{background:#F4F6FA!important;border-color:#D3D9E3!important}
+article th{background:#EEF1F7!important}
+article .cta{background:var(--navy)!important}
+article .cta a{color:#E3C77F!important}
+article .author{border-top-color:var(--navy)!important}
+article a{color:var(--navy-500)}
+.blog-list .lead{color:var(--muted);margin-top:-6px}
+.post-card{display:block;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.post-card:hover{box-shadow:0 12px 32px rgba(18,29,53,.10);transform:translateY(-2px)}
+.post-card .meta{font-size:13px;color:var(--muted)}
+.post-card .cat{display:inline-block;font-size:12px;font-weight:700;color:var(--gold-text);background:#FBF5E6;border-radius:6px;padding:1px 8px;margin-right:6px}
+.post-card h2{font-size:1.15rem;color:var(--ink);margin:8px 0 6px;line-height:1.5}
+.post-card p{margin:0;font-size:15px}
+.blog-foot{border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center;padding:20px 18px}
+.blog-foot a{color:var(--muted)}
