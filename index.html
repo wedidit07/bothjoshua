@@ -33,7 +33,7 @@
 
   <!-- 첫 화면 배경 사진은 미리 불러오기 -->
   <link rel="preload" as="image" href="images/hero-library.webp" type="image/webp">
-  <link rel="stylesheet" href="css/style.css?v=20261211c">
+  <link rel="stylesheet" href="css/style.css?v=20261211d">
   <script>document.documentElement.classList.add('js');</script>
 
   <!-- [SEO] 구조화 데이터 (JSON-LD) -->
@@ -521,7 +521,7 @@
     </header>
 
     <div class="cover-grid">
-      <!-- 교재 1: 1등급 단어장 (표지 사진: 열림프린팅 상품 이미지) -->
+      <!-- 교재 1: 1등급 단어장 (표지 사진 출처: 열림프린팅 상품 이미지) -->
       <article class="card book reveal">
         <div class="book-cover img-zoom">
           <picture>
@@ -529,9 +529,11 @@
             <img src="images/book-vocab.jpg" alt="조슈아영어 1등급 단어장 1권 표지" width="750" height="1000" loading="lazy">
           </picture>
         </div>
-        <p class="book-tag">어휘 · 16단계</p>
-        <h4>1등급 단어장</h4>
-        <p>16단계 · 9,000여 개 필수 단어 · 원어민 음성 18,000+. 듣고, 따라 읽고, 써 보며 익힌 뒤 다음 수업에서 바로 확인합니다.</p>
+        <div class="book-body">
+          <p class="book-tag">어휘 · 16단계</p>
+          <h4>1등급 단어장</h4>
+          <p>16단계 · 9,000여 개 필수 단어 · 원어민 음성 18,000+. 듣고, 따라 읽고, 써 보며 익힌 뒤 다음 수업에서 바로 확인합니다.</p>
+        </div>
       </article>
       <!-- 교재 2: 문법 · 내 문장 -->
       <article class="card book reveal">
@@ -541,9 +543,11 @@
             <img src="images/book-grammar.jpg" alt="조슈아영어 Grammar 1-1 교재 표지" width="750" height="1000" loading="lazy">
           </picture>
         </div>
-        <p class="book-tag">문법 · 초등 60강 / 중등 120강</p>
-        <h4>문법 · 내 문장</h4>
-        <p>AI 강의로 개념을 잡고 문법책에 정리한 뒤, 배운 문법으로 직접 문장을 만들고 고칩니다. 조슈아 Grammar · Writing 교재로 이어집니다.</p>
+        <div class="book-body">
+          <p class="book-tag">문법 · 120강</p>
+          <h4>문법 · 내 문장</h4>
+          <p>AI 강의로 개념을 잡고 문법책에 정리한 뒤, 배운 문법으로 직접 문장을 만들고 고칩니다. 초등 60강 · 중등 120강.</p>
+        </div>
       </article>
       <!-- 교재 3: 수준별 리딩 -->
       <article class="card book reveal">
@@ -553,9 +557,11 @@
             <img src="images/book-reading.jpg" alt="조슈아영어 Reading 1-1 교재 표지" width="750" height="1000" loading="lazy">
           </picture>
         </div>
-        <p class="book-tag">리딩 · 6레벨 · 72권</p>
-        <h4>수준별 리딩</h4>
-        <p>720개 수준별 지문. 해석 · 빈칸 · 어순 · 영작으로 깊이 읽고, 단어장에서 만난 단어를 글에서 다시 만납니다.</p>
+        <div class="book-body">
+          <p class="book-tag">리딩 · 72권</p>
+          <h4>수준별 리딩</h4>
+          <p>720개 수준별 지문. 해석 · 빈칸 · 어순 · 영작으로 깊이 읽고, 단어장에서 만난 단어를 글에서 다시 만납니다.</p>
+        </div>
       </article>
       <!-- 교재 4: 단계별 에세이 -->
       <article class="card book reveal">
@@ -565,9 +571,11 @@
             <img src="images/book-writing.jpg" alt="조슈아영어 Writing 1-1 교재 표지" width="750" height="1000" loading="lazy">
           </picture>
         </div>
-        <p class="book-tag">에세이 · 초급 → 고급</p>
-        <h4>단계별 에세이</h4>
-        <p>초급 1문단 → 중급 2문단 → 고급 3문단. 강의 영상으로 배우고, 브레인스토밍 → 초고 → 첨삭 → 다시 쓰기로 완성합니다.</p>
+        <div class="book-body">
+          <p class="book-tag">에세이 · 3단계</p>
+          <h4>단계별 에세이</h4>
+          <p>초급 1문단 → 중급 2문단 → 고급 3문단. 강의 영상으로 배우고, 브레인스토밍 → 초고 → 첨삭 → 다시 쓰기로 완성합니다.</p>
+        </div>
       </article>
       <!-- 교재 5: 메타노트 -->
       <article class="card book reveal">
@@ -577,9 +585,11 @@
             <img src="images/book-metanote.jpg" alt="조슈아영어 메타노트 표지" width="750" height="1000" loading="lazy">
           </picture>
         </div>
-        <p class="book-tag">오답 기록 · 매달</p>
-        <h4>메타노트</h4>
-        <p>영역별 오답을 직접 기록하고 선생님이 확인합니다. 한 달 기록이 실력이 됩니다.</p>
+        <div class="book-body">
+          <p class="book-tag">오답 기록</p>
+          <h4>메타노트</h4>
+          <p>영역별 오답을 직접 기록하고 선생님이 확인합니다. 한 달 기록이 실력이 됩니다.</p>
+        </div>
       </article>
     </div>
 
