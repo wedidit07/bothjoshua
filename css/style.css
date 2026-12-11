@@ -559,6 +559,7 @@ html:not(.js) .faq-a { grid-template-rows: 1fr; }
 }
 .footer-links a:hover { border-color: var(--gold-light); color: var(--gold-light); }
 .footer-info { font-style: normal; display: grid; gap: 6px; line-height: 1.7; }
+.footer-info strong { color: #fff; }
 .footer-info a { color: #fff; }
 .copyright { padding-top: var(--s3); border-top: 1px solid rgba(255,255,255,.1); font-size: 14px; color: #8D99AD; }
 
