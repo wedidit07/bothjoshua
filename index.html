@@ -1,1041 +1,1321 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <!-- ============================================================
-       [SEO] 검색 노출 기본 정보
-       ============================================================ -->
-  <title>보스조슈아영어학원 | 신도림·구로 영어학원 – 그림책 다독부터 수능 영어 1등급까지</title>
-  <meta name="description" content="신도림 영어학원 보스조슈아영어(Both Joshua English). 키즈스토리랜드 연계 독서 프로그램으로 다진 단단한 독서 뿌리 위에, 보스조슈아영어학원이 내신 만점과 수능 1등급을 완성합니다. 구로 영어학원, 초등 영어 다독, 무료 레벨테스트 02-6952-4413.">
-  <meta name="keywords" content="신도림 영어학원, 구로 영어학원, 초등 영어 다독, 수능 영어 1등급, 영어 원서 읽기, 중등 영어 내신, 보스조슈아영어학원, 키즈스토리랜드, 키즈스토리랜드 위디딧">
-  <meta name="theme-color" content="#1B2A4A">
-  <!-- [원장님 입력 필요: 실제 도메인] 홈페이지 주소가 정해지면 example.com 을 모두 바꿔주세요 (4곳) -->
-  <link rel="canonical" href="https://bothjoshua.com/">
-
-  <!-- 파비콘 (탭 아이콘 · 홈 화면 아이콘) -->
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-
-  <!-- [SEO] Open Graph: 카카오톡 등에 링크 공유 시 미리보기 (og-image.jpg 1200x630 제작 완료) -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="보스조슈아영어학원">
-  <meta property="og:title" content="보스조슈아영어학원 | 그림책 한 권에서 수능 1등급까지">
-  <meta property="og:description" content="신도림 태영프라자 5층. 키즈스토리랜드 연계 독서 프로그램으로 다진 독서 뿌리 위에, 보스조슈아영어학원이 내신 만점과 수능 1등급을 완성합니다. 무료 레벨테스트 상담 02-6952-4413">
-  <meta property="og:locale" content="ko_KR">
-  <meta property="og:url" content="https://bothjoshua.com/">
-  <meta property="og:image" content="https://bothjoshua.com/images/og-image.jpg">
-
-  <!-- 폰트: Pretendard (유일한 외부 라이브러리) -->
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-
-  <!-- 첫 화면 배경 사진은 미리 불러오기 -->
-  <link rel="preload" as="image" href="images/hero-library.webp" type="image/webp">
-  <link rel="stylesheet" href="css/style.css?v=20261211d">
-  <script>document.documentElement.classList.add('js');</script>
-
-  <!-- [SEO] 구조화 데이터 (JSON-LD) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "보스조슈아영어학원",
-    "alternateName": ["Both Joshua English", "보스조슈아영어", "BOTH"],
-    "description": "신도림 영어학원. 키즈스토리랜드 연계 독서 프로그램(그림책 다독·스토리텔링, 원서 정독)과 보스조슈아영어학원(내신·수능 영어 1등급 목표)의 단계별 연계 영어 교육.",
-    "url": "https://bothjoshua.com/",
-    "logo": "https://bothjoshua.com/images/favicon.svg",
-    "image": "https://bothjoshua.com/images/og-image.jpg",
-    "telephone": "+82-2-6952-4413",
-    "foundingDate": "2008",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "경인로59길 8 태영프라자 5층 512-1호",
-      "addressLocality": "구로구",
-      "addressRegion": "서울특별시",
-      "addressCountry": "KR"
-    },
-    "areaServed": ["신도림동", "구로구"],
-    "sameAs": [
-      "https://blog.naver.com/both2021",
-      "https://www.instagram.com/bothenglish/"
-    ]
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOTH 보스조슈아영어학원 | 신도림·구로 중등 내신·수능 영어</title>
+<meta name="description" content="영어를 잘하는 아이에서 영어로 결과를 만드는 아이로. 원서읽기로 다진 문해력에 문법·독해·서술형의 정교한 학습 전략을 더합니다. 내신과 수능 1등급을 향한 개인별 맞춤 영어교육, BOTH 보스조슈아영어학원.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BOTH 보스조슈아영어학원 | 중등 내신·수능 영어">
+<meta property="og:description" content="원서읽기로 다진 문해력 + 조슈아 5대 프로그램 + AI 학습관리. 내신과 수능 1등급을 향한 개인별 맞춤 영어교육.">
+<meta property="og:image" content="images/hero-class.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<style>
+  :root{
+    --navy:#0D1B2A; --navy-2:#132A45; --royal:#1D4ED8; --royal-d:#1A44BD;
+    --white:#fff; --soft:#F4F6FA; --ink:#1B2430; --body:#546070; --muted:#8A94A3;
+    --line:#E6EAF1; --line-2:#DCE3EE;
+    --sans:"Pretendard","Pretendard Variable","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    --pad:clamp(20px,5vw,84px);
   }
-  </script>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:96px}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.75;
+       -webkit-font-smoothing:antialiased;word-break:keep-all}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+  .label{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--royal);margin:0 0 14px}
+  h1,h2,h3,h4{margin:0;letter-spacing:-.03em;line-height:1.35}
+  p{margin:0}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+           clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .skip-link{position:absolute;left:16px;top:-60px;z-index:99;background:var(--navy);color:#fff;
+             padding:12px 18px;border-radius:6px;font-size:13px}
+  .skip-link:focus{top:12px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;
+       font-family:var(--sans);font-weight:700;border-radius:6px;padding:17px 30px;font-size:15.5px;
+       letter-spacing:-.01em;transition:background .18s,color .18s,border-color .18s}
+  .btn-royal{background:var(--royal);color:#fff}
+  .btn-royal:hover{background:var(--royal-d)}
+  .btn-ghost{border:1px solid #4E6C8F;color:#DCE6F2;background:transparent;font-weight:500}
+  .btn-ghost:hover{border-color:#8FA9C8;color:#fff}
+  .btn-white{background:#fff;color:var(--royal)}
+  .btn-white:hover{background:#EDF1FF}
+  .btn-outline{border:1px solid var(--line-2);background:#fff;color:var(--ink);font-weight:600}
+  .btn-outline:hover{border-color:#B9C4D6}
+
+  /* ============ header ============ */
+  .site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);
+             border-bottom:1px solid var(--line);backdrop-filter:saturate(180%) blur(6px)}
+  .head-in{display:flex;align-items:center;gap:26px;height:84px}
+  .brand{display:flex;align-items:baseline;gap:12px;flex:0 0 auto}
+  .brand b{font-size:22px;font-weight:800;letter-spacing:.04em;color:var(--navy)}
+  .brand span{font-size:12.5px;color:var(--body);letter-spacing:.02em}
+  .nav{margin-left:auto;display:flex;gap:28px;font-size:14px;color:#2D3949;font-weight:500}
+  .nav a{padding:6px 0;border-bottom:2px solid transparent}
+  .nav a:hover{color:var(--royal);border-bottom-color:var(--royal)}
+  .head-tel{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:800;color:var(--navy);
+            white-space:nowrap;letter-spacing:.01em}
+  .head-tel svg{width:15px;height:15px;fill:var(--royal)}
+  .head-cta{background:var(--royal);color:#fff;font-size:13.5px;font-weight:700;padding:13px 22px;
+            border-radius:6px;white-space:nowrap}
+  .head-cta:hover{background:var(--royal-d)}
+  .m-menu{display:none;margin-left:auto;position:relative}
+  .m-menu summary{list-style:none;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.14em;
+                  padding:10px 0}
+  .m-menu summary::-webkit-details-marker{display:none}
+  .m-menu div{position:absolute;right:0;top:42px;background:#fff;border:1px solid var(--line);
+              min-width:230px;padding:8px 0;box-shadow:0 20px 48px rgba(13,27,42,.14)}
+  .m-menu a{display:block;padding:13px 22px;font-size:14px}
+  .m-menu a:active{background:var(--soft)}
+
+  /* ============ hero ============ */
+  .hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+  .hero-photo{position:absolute;inset:0 0 0 43%;z-index:-1}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:58% 50%;
+                  filter:saturate(.82) brightness(.92) contrast(1.02)}
+  .hero-photo::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,var(--navy) 0%,rgba(13,27,42,.95) 24%,rgba(13,27,42,.62) 52%,rgba(13,27,42,.30) 100%)}
+  .hero-in{position:relative;padding:clamp(60px,7.4vw,116px) 0 clamp(52px,6vw,88px);max-width:690px}
+  .pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #2E4A6B;border-radius:999px;
+        padding:8px 18px;font-size:11px;font-weight:600;letter-spacing:.16em;color:#A9BEDC;margin-bottom:30px}
+  .pill i{width:6px;height:6px;border-radius:50%;background:#7FA6E8}
+  .hero h1{font-size:clamp(34px,4.9vw,58px);line-height:1.3;font-weight:800;letter-spacing:-.035em}
+  .hero h1 em{font-style:normal;display:block}
+  .hero h1 .accent{color:#8FB3FF}
+  .hero-sub{margin:30px 0 0;font-size:16px;line-height:1.95;color:#C4D2E4}
+  .hero-sub strong{display:block;margin-top:12px;color:#EAF0F8;font-weight:700;font-size:17px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+  .hero-micro{margin-top:22px;font-size:12.5px;color:#8FA4BF;letter-spacing:.01em}
+
+  /* ============ roots line ============ */
+  .roots{background:var(--soft);border-bottom:1px solid var(--line)}
+  .roots-in{display:flex;align-items:center;gap:clamp(14px,3vw,40px);padding:20px 0;flex-wrap:wrap}
+  .roots-cap{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--muted);white-space:nowrap}
+  .roots-line{display:flex;align-items:center;gap:clamp(10px,1.6vw,22px);flex-wrap:wrap;font-size:13.5px}
+  .roots-line b{color:var(--royal);font-weight:800;font-size:15px;margin-right:7px;letter-spacing:.01em}
+  .roots-line span{color:#3A4655}
+  .roots-line .arr{color:#B7C1D0;font-size:12px}
+  .roots-link{margin-left:auto;font-size:12.5px;font-weight:700;color:var(--royal);
+              border-bottom:1px solid rgba(29,78,216,.35);padding-bottom:2px;white-space:nowrap}
+  .roots-link:hover{border-bottom-color:var(--royal)}
+
+  /* ============ section basics ============ */
+  .sec{padding:clamp(62px,8vw,112px) 0}
+  .sec-soft{background:var(--soft)}
+  .sec-navy{background:var(--navy);color:#fff}
+  .sec-head{max-width:820px}
+  .sec-head h2{font-size:clamp(26px,3.5vw,38px);font-weight:800;line-height:1.38}
+  .sec-head .lead{margin:18px 0 0;font-size:15.5px;line-height:1.9;color:var(--body)}
+  .sec-navy .sec-head .lead{color:#B9C9DC}
+  .sec-navy .label{color:#7FA6E8}
+
+  /* timeline */
+  .tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:52px;
+      border-top:1px solid var(--line-2)}
+  .tl-item{padding:30px 30px 0 0}
+  .tl-item + .tl-item{border-left:1px solid var(--line-2);padding-left:30px}
+  .tl-y{font-size:30px;font-weight:800;color:var(--royal);letter-spacing:-.02em;line-height:1.1}
+  .tl-n{margin:12px 0 8px;font-size:17px;font-weight:800;color:var(--navy)}
+  .tl-item p{font-size:13.5px;color:var(--body);line-height:1.75}
+
+  /* three reasons */
+  .reasons{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+           border-top:1px solid var(--line-2)}
+  .reason{padding:26px 32px 0 0}
+  .reason + .reason{border-left:1px solid var(--line-2);padding-left:32px}
+  .reason b{display:block;font-size:11.5px;font-weight:800;letter-spacing:.16em;color:var(--royal);margin-bottom:10px}
+  .reason h3{font-size:18.5px;font-weight:800;line-height:1.45}
+  .reason p{margin-top:10px;font-size:13.5px;color:var(--body);line-height:1.8}
+  .kids-callout{margin-top:52px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+     background:#fff;border:1px solid var(--line-2);border-left:3px solid var(--royal);
+     padding:22px 26px;border-radius:0 8px 8px 0}
+  .kids-callout p{font-size:14.5px;font-weight:700;color:var(--navy)}
+  .kids-callout span{display:block;font-size:12.5px;font-weight:400;color:var(--body);margin-top:4px}
+  .kids-callout a{margin-left:auto;font-size:13.5px;font-weight:700;color:var(--royal);
+                  white-space:nowrap;border-bottom:1px solid rgba(29,78,216,.35);padding-bottom:2px}
+
+  /* director */
+  .dir{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:clamp(30px,5vw,80px);
+       align-items:start}
+  .dir h2{font-size:clamp(25px,3.2vw,34px);font-weight:800;line-height:1.42}
+  .quote{margin:34px 0 0;font-size:clamp(18px,2.1vw,23px);font-weight:700;line-height:1.7;
+         color:var(--navy);letter-spacing:-.03em}
+  .quote::before{content:"";display:block;width:38px;height:3px;background:var(--royal);margin-bottom:20px}
+  .dir-body{margin:22px 0 0;font-size:14.5px;color:var(--body);line-height:1.95;max-width:60ch}
+  .dir-body + .dir-body{margin-top:14px}
+  .stats{display:flex;gap:clamp(18px,4vw,52px);margin-top:40px;flex-wrap:wrap}
+  .stats div{border-left:1px solid var(--line-2);padding-left:18px}
+  .stats div:first-child{border-left:0;padding-left:0}
+  .stats b{display:block;font-size:22px;font-weight:800;color:var(--royal);letter-spacing:-.02em}
+  .stats span{font-size:12px;color:var(--body)}
+  .portrait{margin:0}
+  .portrait-frame{border-radius:10px;overflow:hidden;background:#DFE4EC}
+  .portrait img{width:100%;aspect-ratio:778/978;object-fit:cover}
+  .portrait figcaption{margin-top:14px;font-size:12.5px;color:var(--body);line-height:1.7}
+  .portrait figcaption b{display:block;color:var(--navy);font-size:13.5px;font-weight:800}
+
+  /* seven strengths (navy) */
+  .seven{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:54px;
+         border-top:1px solid rgba(255,255,255,.14)}
+  .seven article{padding:28px 26px 0 0}
+  .seven article + article{border-left:1px solid rgba(255,255,255,.12);padding-left:26px}
+  .seven b{font-size:11px;font-weight:800;letter-spacing:.16em;color:#7FA6E8}
+  .seven h3{margin:10px 0 8px;font-size:16.5px;font-weight:800;color:#fff;line-height:1.45}
+  .seven p{font-size:12.8px;color:#A9BCD2;line-height:1.75}
+  .seven-note{margin-top:40px;font-size:12.5px;color:#8CA2BB}
+
+  /* tracks */
+  .tracks{margin-top:48px;border-top:1px solid var(--line-2)}
+  .track{display:grid;grid-template-columns:210px 1fr 1.2fr;gap:clamp(16px,3vw,44px);
+         padding:24px 0;border-bottom:1px solid var(--line-2);align-items:start}
+  .track h3{font-size:17.5px;font-weight:800;color:var(--navy)}
+  .track .who{font-size:12.5px;color:var(--royal);font-weight:700;margin-top:5px;letter-spacing:.01em}
+  .track .goal{font-size:13.5px;color:var(--body);line-height:1.8}
+  .track .detail{font-size:13.5px;color:#38424F;line-height:1.85}
+  .track .detail b{color:var(--navy)}
+
+  /* programs */
+  .prog-head{margin:clamp(52px,6vw,78px) 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .prog-head h3{font-size:clamp(20px,2.4vw,24px);font-weight:800}
+  .prog-head span{font-size:12.5px;color:var(--muted)}
+  .progs{margin-top:22px;border-top:1px solid var(--line-2)}
+  .prog{display:grid;grid-template-columns:56px 200px 1fr;gap:clamp(14px,2.4vw,34px);
+        padding:22px 0;border-bottom:1px solid var(--line-2);align-items:start}
+  .prog .no{font-size:12px;font-weight:800;color:var(--royal);letter-spacing:.1em;padding-top:4px}
+  .prog h4{font-size:16.5px;font-weight:800;color:var(--navy)}
+  .prog .spec{display:block;margin-top:6px;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+  .prog p{font-size:13.5px;color:var(--body);line-height:1.85}
+
+  /* level roadmap */
+  .roadmap{margin-top:clamp(46px,5vw,62px);background:#fff;border:1px solid var(--line-2);
+           border-radius:10px;padding:clamp(24px,3.4vw,40px)}
+  .roadmap h3{font-size:18px;font-weight:800;color:var(--navy)}
+  .roadmap .sub{margin-top:8px;font-size:13px;color:var(--body)}
+  .levels{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:26px}
+  .lv{border-radius:7px;overflow:hidden;border:1px solid var(--line-2);background:#fff}
+  .lv .chip{height:46px;display:flex;align-items:center;justify-content:center;
+            font-size:11.5px;font-weight:800;letter-spacing:.08em}
+  .lv .num{padding:10px 6px;text-align:center;font-size:12px;font-weight:700;color:var(--navy)}
+  .lv .gr{padding:0 6px 11px;text-align:center;font-size:10.5px;color:var(--muted);line-height:1.5}
+  .roadmap-note{margin-top:18px;font-size:11.5px;color:var(--muted)}
+
+  /* coaching contrast */
+  .teach{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px);margin-top:46px}
+  .teach-col{border-radius:10px;padding:clamp(24px,3vw,36px)}
+  .teach-col h3{font-size:12px;font-weight:800;letter-spacing:.16em;margin-bottom:18px}
+  .teach-col ul{margin:0;padding:0;list-style:none}
+  .teach-col li{font-size:14px;padding:11px 0 11px 20px;position:relative;line-height:1.6}
+  .teach-col li::before{content:"";position:absolute;left:0;top:19px;width:6px;height:6px;border-radius:50%}
+  .teach-ai{background:#fff;border:1px solid var(--line-2)}
+  .teach-ai h3{color:var(--royal)}
+  .teach-ai li{border-top:1px solid var(--line-2);color:#333E4C}
+  .teach-ai li:first-child{border-top:0}
+  .teach-ai li::before{background:var(--royal)}
+  .teach-tc{background:var(--navy);color:#E7EEF7}
+  .teach-tc h3{color:#8FB3FF}
+  .teach-tc li{border-top:1px solid rgba(255,255,255,.13);color:#D3DEEE}
+  .teach-tc li:first-child{border-top:0}
+  .teach-tc li::before{background:#8FB3FF}
+
+  /* 5 step day */
+  .day{margin-top:clamp(48px,6vw,70px)}
+  .day h3{font-size:clamp(19px,2.3vw,23px);font-weight:800}
+  .day .sub{margin-top:8px;font-size:13.5px;color:var(--body)}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+  .step{background:#fff;border:1px solid var(--line-2);border-radius:9px;padding:24px 20px 22px;
+        position:relative}
+  .step b{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--royal)}
+  .step h4{margin:9px 0 8px;font-size:15px;font-weight:800;color:var(--navy);line-height:1.45}
+  .step p{font-size:12.3px;color:var(--body);line-height:1.7}
+  .step-now{border-color:#C7D6FE;box-shadow:0 0 0 3px rgba(29,78,216,.07)}
+
+  /* 7 loop */
+  .loop{margin-top:clamp(40px,5vw,56px);border-top:1px solid var(--line-2);padding-top:34px}
+  .loop h3{font-size:16px;font-weight:800;color:var(--navy)}
+  .loop h3 span{font-size:12px;font-weight:600;color:var(--muted);margin-left:10px;letter-spacing:.04em}
+  .loop-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+  .loop-line i{font-style:normal;font-size:11.5px;font-weight:800;color:var(--royal);
+               background:#EEF2FE;border-radius:999px;padding:7px 14px;letter-spacing:.01em}
+  .loop-line em{font-style:normal;color:#B7C1D0;font-size:11px}
+  .loop-note{margin-top:16px;font-size:12.5px;color:var(--body)}
+
+  /* exam */
+  .exam{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:clamp(30px,5vw,72px);align-items:start}
+  .exam h2{font-size:clamp(25px,3.2vw,34px);font-weight:800;line-height:1.42}
+  .exam-list{margin-top:34px;border-top:1px solid var(--line-2)}
+  .exam-list div{padding:20px 0;border-bottom:1px solid var(--line-2);display:grid;
+                 grid-template-columns:150px 1fr;gap:clamp(12px,2vw,28px)}
+  .exam-list h3{font-size:15px;font-weight:800;color:var(--navy)}
+  .exam-list p{font-size:13.3px;color:var(--body);line-height:1.8}
+  .exam .lead{max-width:56ch}
+  .analysis{border:1px solid var(--line-2);border-radius:10px;overflow:hidden;background:#fff}
+  .analysis img{width:100%;aspect-ratio:420/300;object-fit:cover;object-position:50% 50%}
+  .analysis-body{padding:22px 24px 24px}
+  .analysis-body b{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--royal)}
+  .analysis-body h3{margin:8px 0 14px;font-size:15.5px;font-weight:800;color:var(--navy)}
+  .bar{display:flex;align-items:center;gap:10px;margin-top:9px;font-size:12.5px;color:#39434F}
+  .bar span:first-child{width:64px;flex:0 0 64px;color:var(--body)}
+  .bar .track{flex:1;height:8px;background:#EDF0F6;border-radius:999px;overflow:hidden}
+  .bar .track i{display:block;height:100%;background:var(--royal);border-radius:999px}
+  .bar span:last-child{width:38px;text-align:right;font-weight:800;color:var(--navy)}
+  .analysis-body .fine{margin-top:16px;font-size:11px;color:var(--muted);line-height:1.65}
+
+  /* contents */
+  .c-block{margin-top:clamp(44px,5vw,60px)}
+  .c-block > h3{font-size:19px;font-weight:800;color:var(--navy);display:flex;align-items:baseline;
+                gap:12px;flex-wrap:wrap}
+  .c-block > h3 span{font-size:12px;font-weight:600;color:var(--muted)}
+  .jcover{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:24px}
+  .jcover figure{margin:0}
+  .jcover img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;
+              box-shadow:0 10px 24px rgba(13,27,42,.10);background:#EDF0F6}
+  .jcover figcaption{margin-top:11px;font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.5}
+  .jcover figcaption span{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:2px}
+  .sys{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+  .sys article{border:1px solid var(--line-2);border-radius:9px;padding:20px 20px 22px;background:#fff}
+  .sys b{display:block;font-size:13.5px;font-weight:800;color:var(--navy)}
+  .sys span{display:block;margin-top:7px;font-size:11.8px;color:var(--body);line-height:1.7}
+  .c-note{margin-top:24px;font-size:12px;color:var(--muted);line-height:1.75}
+
+  /* class story */
+  .gallery{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:16px;margin-top:40px}
+  .shot{position:relative;border-radius:9px;overflow:hidden;background:#E8ECF3}
+  .shot img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+  .shot figcaption{position:absolute;left:14px;bottom:14px;background:rgba(13,27,42,.86);color:#fff;
+                   font-size:11px;font-weight:700;letter-spacing:.06em;padding:7px 13px;border-radius:999px}
+  .shot.wide img{aspect-ratio:16/11}
+  .rights{margin-top:16px;font-size:11.5px;color:var(--muted)}
+  .seminar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(46px,5vw,64px);
+           align-items:start;border-top:1px solid var(--line-2);padding-top:44px}
+  .seminar h3{font-size:clamp(19px,2.3vw,22px);font-weight:800}
+  .seminar p{margin-top:12px;font-size:13.5px;color:var(--body);line-height:1.9}
+  .posts{margin-top:18px;border-top:1px solid var(--line-2)}
+  .post{display:block;padding:18px 0;border-bottom:1px solid var(--line-2)}
+  .post b{display:block;font-size:14.5px;font-weight:800;color:var(--navy);line-height:1.55}
+  .post span{display:block;margin-top:5px;font-size:12px;color:var(--muted)}
+  .post:hover b{color:var(--royal)}
+  .kids-banner{margin-top:clamp(46px,5vw,64px);background:var(--navy);color:#fff;
+               border-radius:10px;padding:clamp(26px,3.6vw,40px);display:flex;align-items:center;
+               gap:26px;flex-wrap:wrap}
+  .kids-banner .lb{font-size:10.5px;font-weight:800;letter-spacing:.18em;color:#8FB3FF}
+  .kids-banner h3{margin-top:9px;font-size:clamp(18px,2.2vw,22px);font-weight:800}
+  .kids-banner p{margin-top:8px;font-size:13px;color:#B9C9DC;line-height:1.7;max-width:56ch}
+  .kids-banner a{margin-left:auto;background:#fff;color:var(--navy);border-radius:6px;
+                 padding:15px 24px;font-size:13.5px;font-weight:800;white-space:nowrap}
+  .kids-banner a:hover{background:#E9EFFF}
+
+  /* cta band */
+  .cta-band{background:var(--royal);color:#fff;padding:clamp(34px,4.4vw,52px) 0}
+  .cta-in{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  .cta-in h2{font-size:clamp(21px,2.7vw,27px);font-weight:800;letter-spacing:-.03em}
+  .cta-in p{margin-top:9px;font-size:13px;color:#CBD9FF}
+  .cta-in .cta-right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .cta-in .telbox{text-align:right;font-size:11.5px;color:#CBD9FF;line-height:1.5}
+  .cta-in .telbox b{display:block;font-size:19px;color:#fff;font-weight:800;letter-spacing:.01em}
+
+  /* faq */
+  .faq-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+            gap:clamp(34px,5vw,76px);align-items:start}
+  .faq h2{font-size:clamp(25px,3.2vw,33px);font-weight:800;line-height:1.42}
+  details.qa{border-bottom:1px solid var(--line-2);padding:20px 0}
+  details.qa summary{cursor:pointer;list-style:none;font-size:15px;font-weight:800;color:var(--navy);
+                     display:flex;gap:14px;align-items:flex-start;line-height:1.6}
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::after{content:"+";margin-left:auto;color:var(--royal);font-weight:700;font-size:17px}
+  details.qa[open] summary::after{content:"−"}
+  details.qa .a{padding:14px 0 2px 32px;font-size:13.5px;color:var(--body);line-height:1.9}
+  details.qa:first-of-type{border-top:1px solid var(--line-2);margin-top:24px}
+  .enroll{background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:clamp(24px,3vw,32px)}
+  .enroll h3{font-size:17px;font-weight:800;color:var(--navy)}
+  .enroll ol{margin:16px 0 0;padding-left:0;list-style:none;counter-reset:s}
+  .enroll li{counter-increment:s;position:relative;padding:12px 0 12px 34px;font-size:13.5px;
+             color:#333E4C;border-top:1px solid var(--line);line-height:1.6}
+  .enroll li:first-child{border-top:0}
+  .enroll li::before{content:counter(s);position:absolute;left:0;top:12px;width:22px;height:22px;
+     border-radius:50%;background:#EEF2FE;color:var(--royal);font-size:11px;font-weight:800;
+     display:flex;align-items:center;justify-content:center}
+  .enroll li small{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+  .askbox{margin-top:22px;background:var(--soft);border-radius:8px;padding:20px 22px}
+  .askbox b{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--royal)}
+  .askbox p{margin-top:9px;font-size:12.5px;color:var(--body);line-height:1.8}
+  .askbox ul{margin:8px 0 0;padding-left:16px;font-size:12.5px;color:var(--body);line-height:1.85}
+
+  /* consult */
+  .consult-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+                gap:clamp(34px,5vw,76px);align-items:start}
+  .consult h2{font-size:clamp(25px,3.2vw,33px);font-weight:800;line-height:1.4}
+  .consult .lead{margin-top:16px;font-size:14px;color:var(--body);line-height:1.9}
+  .tel-big{margin-top:30px;font-size:12px;color:var(--body);letter-spacing:.04em}
+  .tel-big b{display:block;margin-top:5px;font-size:clamp(28px,3.6vw,38px);font-weight:800;
+             color:var(--navy);letter-spacing:-.01em}
+  .tel-big b a:hover{color:var(--royal)}
+  .where{margin-top:28px;border-top:1px solid var(--line-2);padding-top:22px;font-size:13px;
+         color:var(--body);line-height:1.9}
+  .where b{color:var(--navy)}
+  .where .mapbtns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .where .mapbtns .btn{padding:11px 16px;font-size:12.5px;border-radius:5px}
+  form.consult-form{background:#fff;border:1px solid var(--line-2);border-radius:10px;
+                    padding:clamp(24px,3.2vw,36px);box-shadow:0 12px 30px rgba(13,27,42,.05)}
+  form.consult-form h3{font-size:16px;font-weight:800;color:var(--navy);margin-bottom:4px}
+  form.consult-form .fs{margin-top:16px}
+  .f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+  label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#6B7789;margin-bottom:7px}
+  label .req{color:var(--royal)}
+  input,select,textarea{width:100%;padding:14px;border:1px solid #DCE2EC;border-radius:6px;
+    background:#fff;font-family:var(--sans);font-size:14px;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--royal);box-shadow:0 0 0 3px rgba(29,78,216,.10)}
+  textarea{min-height:88px;resize:vertical}
+  .agree{margin-top:18px;display:flex;align-items:flex-start;gap:9px;font-size:12.5px;color:#5C6776}
+  .agree input{width:16px;height:16px;flex:0 0 16px;margin-top:3px}
+  .agree-body label{display:block;margin:0;font-size:12.5px;font-weight:400;letter-spacing:0;color:#5C6776;cursor:pointer}
+  .privacy{margin-top:6px;font-size:11.5px;color:var(--muted)}
+  .privacy summary{cursor:pointer;color:#5C6776}
+  .privacy ul{margin:8px 0 0;padding-left:16px;line-height:1.8}
+  .form-note{margin-top:14px;font-size:11.5px;color:var(--muted);line-height:1.7}
+  .form-result{margin-top:14px;font-size:13px;font-weight:700;color:var(--royal)}
+  .form-result.err{color:#C0392B}
+
+  /* footer */
+  footer{background:var(--navy);color:#8FA3BC;font-size:12px;padding:44px 0 40px;line-height:1.95}
+  .foot{display:grid;grid-template-columns:1.1fr 1.6fr .8fr;gap:clamp(22px,4vw,48px)}
+  .foot b{color:#fff;font-size:13px;letter-spacing:.03em;display:block;margin-bottom:8px}
+  .foot .f-brand p{color:#8FA3BC}
+  .foot a:hover{color:#9DB8E8}
+  .foot .f-links{display:flex;gap:14px;margin-top:12px}
+  .foot address{font-style:normal;color:#96AAC4}
+  .foot address strong{color:#D7E2EF;font-weight:700}
+  .foot .copy{color:#69809B;font-size:11.5px}
+
+  /* mobile bar */
+  .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;
+        border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(13,27,42,.07);
+        padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  .mbar div{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+          font-size:11px;font-weight:700;color:#34404F;padding:7px 0;border-radius:6px}
+  .mbar a svg{width:19px;height:19px;fill:currentColor}
+  .mbar .m-main{background:var(--royal);color:#fff}
+
+  /* ============ responsive ============ */
+  @media (max-width:1180px){
+    .nav{gap:20px;font-size:13px}
+    .dir{grid-template-columns:minmax(0,1fr) 340px}
+    .seven{grid-template-columns:repeat(2,1fr)}
+    .seven article{padding:24px 24px 24px 0}
+    .seven article:nth-child(3){border-left:0;padding-left:0}
+    .seven article:nth-child(odd){padding-left:0}
+    .seven article:nth-child(even){border-left:1px solid rgba(255,255,255,.12);padding-left:24px}
+    .levels{grid-template-columns:repeat(4,1fr)}
+    .jcover{grid-template-columns:repeat(5,1fr);gap:12px}
+    .sys{grid-template-columns:repeat(2,1fr)}
+    .exam{grid-template-columns:1fr}
+    .exam .analysis{max-width:520px}
+  }
+  @media (max-width:960px){
+    .nav,.head-tel,.head-cta{display:none}
+    .m-menu{display:block}
+    .hero-photo{position:relative;inset:auto;height:300px;order:2}
+    .hero-photo::after{background:linear-gradient(0deg,var(--navy) 2%,rgba(13,27,42,.35) 55%,rgba(13,27,42,.12) 100%)}
+    .hero{display:flex;flex-direction:column}
+    .hero .wrap{order:1}
+    .hero-in{max-width:none;padding:46px 0 42px}
+    .roots-link{margin-left:0}
+    .tl,.reasons{grid-template-columns:1fr;border-top:0}
+    .tl-item,.reason{padding:18px 0 0 0}
+    .tl-item + .tl-item,.reason + .reason{border-left:0;padding-left:0;border-top:1px solid var(--line-2);
+                                          margin-top:18px;padding-top:20px}
+    .dir{grid-template-columns:1fr}
+    .portrait{max-width:396px}
+    .track{grid-template-columns:1fr;gap:8px;padding:20px 0}
+    .track .who{margin-top:0}
+    .prog{grid-template-columns:40px 1fr;gap:10px}
+    .prog p{grid-column:2}
+    .teach,.seminar,.faq-grid,.consult-grid,.gallery{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .gallery .shot img,.shot.wide img{aspect-ratio:16/10}
+    .foot{grid-template-columns:1fr}
+    .kids-banner a{margin-left:0}
+    .cta-in{flex-direction:column;align-items:flex-start}
+    .cta-in .cta-right{width:100%;justify-content:space-between}
+    .cta-in .telbox{text-align:left}
+    .mbar{display:block}
+    body{padding-bottom:74px}
+  }
+  @media (max-width:640px){
+    .head-in{height:68px}
+    .brand b{font-size:19px}
+    .brand span{display:none}
+    .hero h1{font-size:31px}
+    .hero-sub{font-size:14.5px}
+    .hero-cta .btn{width:100%}
+    .steps{grid-template-columns:1fr}
+    .jcover{grid-template-columns:repeat(2,1fr)}
+    .sys{grid-template-columns:1fr}
+    .f-row{grid-template-columns:1fr}
+    .stats{gap:18px}
+    .exam-list div{grid-template-columns:1fr;gap:4px}
+    .levels{gap:8px}
+  }
+</style>
 </head>
 <body>
-
 <a class="skip-link" href="#main">본문 바로가기</a>
 
-<!-- ================================================================
-     1) 상단 헤더 — 스크롤하면 흰 배경 + 그림자
-     ================================================================ -->
-<header class="site-header" id="top">
-  <div class="container header-inner">
-    <!-- 로고: 별도 로고 파일이 없어 SVG로 제작 (images/favicon.svg 와 같은 모양) -->
-    <a href="#top" class="logo" aria-label="보스조슈아영어학원 처음으로">
-      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
-        <rect x="1" y="1" width="38" height="38" rx="10" fill="currentColor"/>
-        <path d="M10 12.5c3.5-1.2 7-1 10 1v15c-3-2-6.5-2.2-10-1z M30 12.5c-3.5-1.2-7-1-10 1v15c3-2 6.5-2.2 10-1z" fill="none" stroke="#C8A24B" stroke-width="1.8" stroke-linejoin="round"/>
-      </svg>
-      <span class="logo-text">
-        <span class="logo-ko">보스조슈아영어학원</span>
-        <span class="logo-en">BOTH JOSHUA ENGLISH</span>
-      </span>
+<!-- ================= HEADER ================= -->
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="BOTH 보스조슈아영어학원 처음으로">
+      <b>BOTH</b><span>보스조슈아영어학원</span>
     </a>
-
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
-      <ul>
-        <li><a href="#about">학원소개</a></li>
-        <li><a href="#curriculum">교육과정</a></li>
-        <li><a href="#system">성장시스템</a></li>
-        <li><a href="#gallery">수업현장</a></li>
-        <li><a href="#news">소식</a></li>
-        <li><a href="#blog">블로그</a></li>
-        <li><a href="#location">오시는길</a></li>
-      </ul>
-      <a class="btn btn-gold nav-cta" href="#consult">무료 레벨테스트</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#brand">브랜드·원장</a>
+      <a href="#curriculum">교육과정</a>
+      <a href="#coaching">AI코칭·내신</a>
+      <a href="#contents">조슈아 교재</a>
+      <a href="#class">수업현장·상담</a>
     </nav>
+    <a class="head-tel" href="tel:0269524413">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1z"/></svg>
+      02-6952-4413
+    </a>
+    <a class="head-cta" href="#consult">무료 레벨테스트</a>
+    <details class="m-menu">
+      <summary>MENU</summary>
+      <div>
+        <a href="#brand">브랜드·원장</a>
+        <a href="#curriculum">교육과정</a>
+        <a href="#coaching">AI코칭·내신</a>
+        <a href="#contents">조슈아 교재</a>
+        <a href="#class">수업현장·상담</a>
+        <a href="#faq">입학 안내·FAQ</a>
+        <a href="#consult">무료 레벨테스트</a>
+        <a href="kids.html">키즈스토리랜드 안내</a>
+      </div>
+    </details>
   </div>
 </header>
 
 <main id="main">
 
-<!-- ================================================================
-     2) 메인 비주얼 (히어로)
-     - 배경: 사진 + 네이비 반투명 그라데이션
-     - PC(1200px 이상)에서만 배경 영상 재생, 모바일은 사진만 (데이터 절약)
-     ================================================================ -->
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-media" aria-hidden="true">
-    <picture>
-      <source srcset="images/hero-library.webp" type="image/webp">
-      <img src="images/hero-library.jpg" alt="" width="1600" height="901" fetchpriority="high">
-    </picture>
-    <!-- 배경 영상: js/main.js 가 PC 화면에서만 data-src 를 불러옵니다 -->
-    <video class="hero-video" muted loop playsinline preload="none"
-           poster="images/poster-class-reading-g6.jpg" data-src="videos/class-reading-g6.mp4"></video>
+<!-- ================= SECTION 01 · 메인 비주얼 ================= -->
+<section class="hero" id="top">
+  <div class="hero-photo" aria-hidden="true">
+    <img src="images/hero-class.jpg" alt="">
   </div>
-
-  <div class="container hero-inner">
-    <p class="hero-eyebrow">신도림 · 구로 영어학원 &nbsp;|&nbsp; 유아 · 초등 · 중등</p>
-    <h1 class="hero-title" id="hero-title">
-      그림책 한 권에서<br>
-      <em>수능 1등급</em>까지,<br>
-      이어서 완성합니다
-    </h1>
-    <p class="hero-desc">
-      키즈스토리랜드에서 원서로 다진 단단한 독서 뿌리,<br class="br-pc">
-      보스조슈아영어학원에서 내신 만점과 수능 1등급으로 완성합니다.
-    </p>
-    <div class="hero-actions">
-      <a class="btn btn-gold btn-lg" href="#consult">
-        무료 레벨테스트 신청
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a class="btn btn-outline-light btn-lg" href="#curriculum">커리큘럼 보기</a>
+  <div class="wrap">
+    <div class="hero-in">
+      <p class="pill"><i></i>BOTH 보스조슈아영어학원</p>
+      <h1>
+        <em>영어를 잘하는 아이에서</em>
+        <em>영어로 <span class="accent">결과</span>를 만드는</em>
+        <em>아이로.</em>
+      </h1>
+      <p class="hero-sub">
+        원서읽기로 다진 문해력에 문법·독해·서술형의<br>
+        정교한 학습 전략을 더합니다.
+        <strong>내신과 수능 1등급을 향한 개인별 맞춤 영어교육</strong>
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-royal" href="#consult">무료 레벨테스트 신청</a>
+        <a class="btn btn-ghost" href="#curriculum">교육과정 알아보기</a>
+      </div>
+      <p class="hero-micro">상담 전화 02-6952-4413 · 레벨테스트 무료 · 서울 구로구 경인로59길 8</p>
     </div>
-    <ul class="hero-chips">
-      <li>원서 읽기 + 문해력</li>
-      <li>AI 학습관리 + 선생님 코칭</li>
-      <li>꼼꼼한 내신 관리</li>
-    </ul>
   </div>
 </section>
 
-<!-- ================================================================
-     3) 신뢰 지표 바 — 숫자 카운트업 (data-count 값 수정)
-     ================================================================ -->
-<section class="stats" aria-label="숫자로 보는 보스조슈아">
-  <div class="container">
-    <ul class="stats-grid">
-      <li class="stat reveal">
-        <p class="stat-num"><span class="count" data-count="20">20</span><span class="stat-unit">년+</span></p>
-        <p class="stat-label">대표 원장 영어교육 경력</p>
-      </li>
-      <li class="stat reveal">
-        <p class="stat-num"><span class="count" data-count="2008" data-from="1990">2008</span><span class="stat-unit">년</span></p>
-        <p class="stat-label">다독관 오픈 (스토리텔링 전문)</p>
-      </li>
-      <li class="stat reveal">
-        <p class="stat-num"><span class="count" data-count="16">16</span><span class="stat-unit">단계</span></p>
-        <p class="stat-label">White ~ Purple 레벨 시스템</p>
-      </li>
-      <li class="stat reveal">
-        <p class="stat-num"><span class="stat-unit stat-pre">중1 전원</span><span class="count" data-count="90">90</span><span class="stat-unit">점↑</span></p>
-        <p class="stat-label">2026년 2학기 중간고사</p>
-      </li>
-    </ul>
+<!-- 2008 뿌리 한 줄 + 키즈스토리랜드 연결 -->
+<div class="roots">
+  <div class="wrap roots-in">
+    <p class="roots-cap">BRAND ROOTS</p>
+    <div class="roots-line">
+      <span><b>2008</b>키즈스토리랜드</span>
+      <span class="arr">→</span>
+      <span><b>2021</b>보스영어</span>
+      <span class="arr">→</span>
+      <span><b>2026</b>보스조슈아영어</span>
+    </div>
+    <a class="roots-link" href="kids.html">키즈스토리랜드 연계 안내 보기 →</a>
   </div>
-</section>
+</div>
 
-<!-- ================================================================
-     4) 학원 소개 — 지그재그(사진+글) + 연혁 + 강점 카드
-     ================================================================ -->
-<section class="section" id="about" aria-labelledby="about-title">
-  <div class="container">
-    <div class="zigzag-row">
-      <div class="zz-media reveal">
-        <picture>
-          <source srcset="images/facility-overview.webp" type="image/webp">
-          <img src="images/facility-overview.jpg" alt="보스조슈아영어학원 강의실 전경" width="1447" height="1087" loading="lazy">
-        </picture>
+<!-- ================= SECTION 02 · 브랜드 스토리 ================= -->
+<section class="sec" id="brand">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">BRAND STORY · 2008 → 2021 → 2026</p>
+      <h2>보스영어는 왜<br>보스조슈아영어가 되었을까요?</h2>
+      <p class="lead">
+        2021년 보스영어는 “학습 능력과 인지 속도가 서로 다른 아이들을 어떻게 하면 한 명도 소외되지 않게
+        가르칠 수 있을까”라는 고민에서 출발했습니다. 그 철학은 그대로 두고, 2026년 조슈아 영어교육
+        프로그램과 AI 학습관리 시스템을 더해 <strong>내신과 수능 1등급이라는 결과까지 책임지는 시스템</strong>으로
+        이름을 바꿨습니다.
+      </p>
+    </div>
+
+    <div class="tl">
+      <div class="tl-item">
+        <p class="tl-y">2008</p>
+        <h3 class="tl-n">키즈스토리랜드</h3>
+        <p>그림책 스토리텔링으로 시작한 영어교육의 뿌리. 다독관과 정독관에서 원서로 문해력을 다집니다.</p>
       </div>
-      <div class="zz-text reveal">
-        <p class="eyebrow">ABOUT BOTH JOSHUA</p>
-        <h2 class="section-title" id="about-title">교실에서 소외되는 아이 없이,<br>한 명 한 명 제대로</h2>
-        <p class="section-lead">
-          학습 능력과 인지 속도가 서로 다른 아이들이 어떻게 하면 한 명 한 명 제대로 배울 수 있을까.
-          보스조슈아는 이 질문에서 출발했습니다. 정해진 진도를 모두에게 똑같이 입히지 않고,
-          아이에게 맞춰 영어를 <strong>비스포크(맞춤 설계)</strong>합니다.
-        </p>
-        <!-- 연혁 (출처: 학부모 설명회 자료) -->
-        <ol class="history">
-          <li><span>2008</span>키즈스토리랜드 설립 — 스토리텔링 전문 영어 독서 프로그램</li>
-          <li><span>확장</span>리딩터치 정독관 개관 — 원서 정독 &amp; 문해력 센터</li>
-          <li><span>2021</span>보스영어학원 개원 — 비스포크 맞춤형 내신·수능 학원 인가</li>
-          <li><span>2026</span>보스조슈아영어학원으로 도약 — 조슈아 커리큘럼 &amp; AI 메타인지 시스템</li>
-        </ol>
+      <div class="tl-item">
+        <p class="tl-y">2021</p>
+        <h3 class="tl-n">보스영어</h3>
+        <p>한 아이도 소외되지 않는 개인별 맞춤 영어교육. 아이마다 다른 진도와 속도를 관리합니다.</p>
+      </div>
+      <div class="tl-item">
+        <p class="tl-y">2026</p>
+        <h3 class="tl-n">보스조슈아영어</h3>
+        <p>조슈아 프로그램 + AI 학습관리로 내신·수능 1등급을 향해 학습의 방향을 뾰족하게 맞췄습니다.</p>
       </div>
     </div>
 
-    <h3 class="sub-title sub-title-center reveal">왜 보스조슈아인가요?</h3>
-    <div class="card-grid card-grid-4">
-      <article class="card feature reveal">
-        <span class="feature-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><path d="M4 19h4v-4h4v-4h4V7h4"/><path d="M4 19v1M20 4v3"/></svg>
-        </span>
-        <h3>유아부터 수능까지<br>끊김 없는 3단계</h3>
-        <p>키즈스토리랜드 연계 독서(다독관·정독관)로 뿌리를 다진 뒤, 보스조슈아영어학원에서 내신과 수능으로 완성합니다. 단계가 이어지니 학원을 옮길 때마다 처음부터 다시 시작하지 않아도 됩니다.</p>
+    <div class="reasons">
+      <article class="reason">
+        <b>REASON 01</b>
+        <h3>AI 기반의 정교한 학습 관리</h3>
+        <p>단어·문법·리딩·에세이·내신을 영역별로 나눠 매일의 학습 기록을 남기고, AI와 선생님이 그 기록을 함께 봅니다.</p>
       </article>
-      <article class="card feature reveal">
-        <span class="feature-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><path d="M3 5.5C6 4.5 9 4.7 12 6.5v13c-3-1.8-6-2-9-1z"/><path d="M21 5.5c-3-1-6-.8-9 1v13c3-1.8 6-2 9-1z"/></svg>
-        </span>
-        <h3>원서 읽기로 키우는<br>진짜 문해력</h3>
-        <p>그림책 스토리텔링에서 챕터북·논픽션까지. 읽은 내용을 근거를 들어 말하고 쓰며, ‘도전 1000권’으로 읽는 습관을 만듭니다.</p>
+      <article class="reason">
+        <b>REASON 02</b>
+        <h3>영역별 약점(Weakness)을 즉시 보완</h3>
+        <p>같은 반, 같은 학년이라도 아이마다 부족한 영역이 다릅니다. 진단한 약점을 그 자리에서 채우는 학습으로 설계합니다.</p>
       </article>
-      <article class="card feature reveal">
-        <span class="feature-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></svg>
-        </span>
-        <h3>AI 학습관리 +<br>선생님 코칭</h3>
-        <p>AI가 영역별 진단·반복 학습·에세이 첨삭을 맡고, 선생님은 동기부여와 공부 전략을 조정합니다.</p>
-      </article>
-      <article class="card feature reveal">
-        <span class="feature-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></svg>
-        </span>
-        <h3>문항 단위로 분석하는<br>꼼꼼한 내신 관리</h3>
-        <p>인근 중학교 기출을 문항별로 분석해 영역별 전략을 세우고, 실제 시험과 같은 조건의 모의고사로 대비합니다.</p>
+      <article class="reason">
+        <b>REASON 03</b>
+        <h3>원서 읽기 + 내신·수능 1등급 직결</h3>
+        <p>키즈스토리랜드에서 다진 원서 문해력을 그대로 이어받아, 중등 내신과 수능형 독해로 연결합니다.</p>
       </article>
     </div>
-  </div>
-</section>
 
-<!-- ================================================================
-     5) 교육과정 — 키즈스토리랜드 연계 독서(다독관·정독관) → 보스조슈아영어학원 (단계별 대표 사진 + 아이콘)
-     ================================================================ -->
-<section class="section section-alt" id="curriculum" aria-labelledby="curriculum-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow">CURRICULUM</p>
-      <h2 class="section-title" id="curriculum-title">아이의 성장에 맞춘 3단계 로드맵</h2>
-      <p class="section-lead">함께 듣던 책에서, 혼자 읽고 설명하는 책으로. 그리고 내신과 수능을 해내는 실력으로.</p>
-    </header>
-
-    <ol class="roadmap">
-      <!-- STEP 1 : 키즈스토리랜드 다독관 -->
-      <li class="road-step reveal">
-        <div class="road-badge"><span>STEP</span>01</div>
-        <article class="card road-card">
-          <div class="road-photo">
-            <picture>
-              <source srcset="images/kids-storytelling.webp" type="image/webp">
-              <img src="images/kids-storytelling.jpg" alt="다독관에서 선생님과 둘러앉아 그림책 이야기를 나누는 아이들" width="1600" height="901" loading="lazy">
-            </picture>
-            <span class="road-icon" aria-hidden="true">
-              <svg class="ico" viewBox="0 0 24 24"><path d="M3 5.5C6 4.5 9 4.7 12 6.5v13c-3-1.8-6-2-9-1z"/><path d="M21 5.5c-3-1-6-.8-9 1v13c3-1.8 6-2 9-1z"/></svg>
-            </span>
-          </div>
-          <div class="road-body">
-            <p class="road-target">[연계 독서관]</p>
-            <h3>키즈스토리랜드 <span class="gold">다독관</span></h3>
-            <p class="road-sub">태영프라자 3층 316호 · 그림책 스토리텔링 · 재즈챈트 · 소리 파닉스</p>
-            <p>그림을 관찰하고, “왜 그럴까?” 이유를 생각하고, 다음 장면을 상상하며 내 경험과 연결해 말합니다.</p>
-            <ul class="check-list">
-              <li>그림책 스토리텔링 · 재즈챈트 · 역할놀이 · 도전 1000권</li>
-              <li>소리 파닉스 → 초기·유창성 리더</li>
-              <li>초등 저학년반 소수정예 6명 · 85분</li>
-              <li>선생님 2분과 주 2회 영역별 수업 (Story + ORT)</li>
-              <li>키즈스토리랜드 위디딧의 독립 독서 프로그램</li>
-            </ul>
-          </div>
-        </article>
-      </li>
-
-      <!-- STEP 2 : 정독관 -->
-      <li class="road-step reveal">
-        <div class="road-badge"><span>STEP</span>02</div>
-        <article class="card road-card">
-          <div class="road-photo">
-            <picture>
-              <source srcset="images/jeongdok-room.webp" type="image/webp">
-              <img src="images/jeongdok-room.jpg" alt="원서가 꽂힌 서가와 책상이 있는 정독관 교실" width="1600" height="901" loading="lazy">
-            </picture>
-            <span class="road-icon" aria-hidden="true">
-              <svg class="ico" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5M10.5 8v5"/></svg>
-            </span>
-          </div>
-          <div class="road-body">
-            <p class="road-target">[연계 독서관]</p>
-            <h3>키즈스토리랜드 <span class="gold">정독관</span></h3>
-            <p class="road-sub">태영프라자 5층 506-1호 · 원서 정독 · 리딩터치 · 챕터북 다독 &amp; 논픽션</p>
-            <p>유창성 리더 단계를 마치면 테스트를 거쳐 정독관으로 올라갑니다. 이야기를 길게 읽고 흐름과 핵심을 정리합니다.</p>
-            <ul class="check-list">
-              <li>챕터북 · 논픽션 정독</li>
-              <li>Grammar · Writing · Reading · Speaking · Vocabulary</li>
-              <li>요약하기 · 근거 들어 쓰기 · 발표</li>
-              <li>전자영어도서관 연계</li>
-            </ul>
-          </div>
-        </article>
-      </li>
-
-      <!-- STEP 3 : 보스조슈아영어학원 -->
-      <li class="road-step reveal">
-        <div class="road-badge road-badge-goal"><span>STEP</span>03</div>
-        <article class="card road-card road-card-goal">
-          <div class="road-photo">
-            <picture>
-              <source srcset="images/class-boss-lesson.webp" type="image/webp">
-              <img src="images/class-boss-lesson.jpg" alt="보스조슈아영어학원 강의실에서 선생님 설명을 듣는 학생들" width="1600" height="900" loading="lazy">
-            </picture>
-            <span class="road-icon road-icon-gold" aria-hidden="true">
-              <svg class="ico" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg>
-            </span>
-          </div>
-          <div class="road-body">
-            <p class="road-target">[학원 본원]</p>
-            <h3><span class="gold">보스조슈아영어학원</span></h3>
-            <p class="road-sub">태영프라자 5층 512-1호 · 조슈아 5대 프로그램 · 중등 내신 &amp; 수능 1등급</p>
-            <p>1등급 단어장 · 문법 · 리딩 · 에세이 · 내신 대비, 조슈아 5대 프로그램을 영역별로 밀어 주며 중등 내신을 완성하고 수능 1등급까지 입시를 관리합니다. 문법·실력·관리의 3박자로 중학교 때 고등 영어의 기반을 완성합니다.</p>
-            <ul class="check-list">
-              <li><strong>문법</strong> 규칙 기억 → 문장 속 이해 → 적용 → 내 문장으로 쓰기</li>
-              <li><strong>실력</strong> 원서읽기 · AI 라이팅 첨삭 · 하브루타 발표</li>
-              <li><strong>내신</strong> 우리 학교 시험 범위에 맞춘 서술형 · 내신 에세이</li>
-              <li><strong>관리</strong> 학교별 시험 분석 · 실전 모의고사 · 성적 역전 프로그램</li>
-              <li>PRIME CLASS (내신·수능 1등급 목표) 운영</li>
-            </ul>
-          </div>
-        </article>
-      </li>
-    </ol>
-
-    <p class="roadmap-note reveal">※ 키즈스토리랜드 위디딧(태영프라자 3층 316호 · 5층 506-1호)은 보스조슈아영어학원(5층 512-1호)의 공식 연계 독서 스토리텔링 파트너입니다.</p>
-    <p class="roadmap-note reveal">※ 실제 시작 단계는 레벨테스트 결과로 결정합니다.</p>
-  </div>
-</section>
-
-<!-- ================================================================
-     6) 수업 방식 — 사진과 글이 좌우로 번갈아 나오는 지그재그
-     ================================================================ -->
-<section class="section" id="method" aria-labelledby="method-title">
-  <div class="container">
-    <header class="section-head section-head-center reveal">
-      <p class="eyebrow">HOW WE TEACH</p>
-      <h2 class="section-title" id="method-title">교실에서는 이렇게 배웁니다</h2>
-    </header>
-
-    <!-- 지그재그 1 : 사진은 새로 고를 때까지 넣지 않음(글만) -->
-    <div class="zigzag-row zigzag-text-only">
-      <div class="zz-text reveal">
-        <p class="zz-no">01</p>
-        <h3 class="zz-title">1등급 단어장부터 내신 에세이까지<br>조슈아 다섯 프로그램을 한 줄씩</h3>
-        <p>조슈아 프로그램은 단어 · 문법 · 리딩 · 에세이 · 내신을 다섯 갈래로 나누어, 갈래마다 지금 어디까지 왔는지 진도를 따로 관리합니다.
-          같은 반에서도 시작점과 속도가 다르기 때문에, 다음에 무엇을 할지는 아이의 기록을 보고 정합니다.</p>
-        <ul class="mini-flow">
-          <li><strong>1등급 단어장</strong> 9,000여 개 필수 단어를 원어민 음성으로 듣고 따라 읽고 써 보며, 다음 수업에서 바로 확인해요</li>
-          <li><strong>문법 · 내 문장</strong> 개념을 배우고 끝나지 않고, 배운 문법으로 직접 문장을 만들고 고쳐요</li>
-          <li><strong>수준별 리딩</strong> 720개 수준별 지문으로, 재미있는 이야기부터 수능형 지문까지 읽어요</li>
-          <li><strong>단계별 에세이</strong> 초급 1문단 → 중급 2문단 → 고급 3문단, 강의 영상으로 배우고 직접 쓰고 고쳐요</li>
-          <li><strong>내신 대비 · 내신 에세이</strong> 우리 학교 시험 범위에 맞춰 서술형 · 내신 에세이까지 써 보고 틀린 것은 다시 잡아요</li>
-        </ul>
-        <p class="zz-note">단어장에서 만난 단어를 리딩 지문에서 다시 만나고, 영역별 오답은 메타노트에 기록해 선생님이 확인합니다.</p>
-      </div>
-    </div>
-
-    <!-- 지그재그 2 (좌우 반전) -->
-    <div class="zigzag-row zigzag-reverse">
-      <div class="zz-media img-zoom reveal">
-        <picture>
-          <source srcset="images/library1.webp" type="image/webp">
-          <img src="images/library1.jpg" alt="레벨별로 정리된 영어 원서 서가" width="1200" height="1600" loading="lazy">
-        </picture>
-      </div>
-      <div class="zz-text reveal">
-        <p class="zz-no">02</p>
-        <h3 class="zz-title">함께 듣던 책에서,<br>혼자 읽고 설명하는 책으로</h3>
-        <p>유창성 리더 단계를 마치면 정독관에서 정독 수업을 시작합니다. 읽고 끝내지 않고, 요약하고 근거를 들어 설명하는 것까지 갑니다.</p>
-        <ol class="mini-flow">
-          <li><strong>정독 · 리딩터치</strong> 문장 구조와 맥락을 정확히 파악해요</li>
-          <li><strong>챕터북</strong> 긴 호흡의 원서를 스스로 읽어요</li>
-          <li><strong>픽션 · 논픽션</strong> 요약하고 근거를 들어 말하고 써요</li>
-        </ol>
-      </div>
-    </div>
-
-    <!-- 지그재그 3 -->
-    <div class="zigzag-row">
-      <div class="zz-media img-zoom reveal">
-        <picture>
-          <source srcset="images/board-explain-elem.webp" type="image/webp">
-          <img src="images/board-explain-elem.jpg" alt="화이트보드 앞에서 배운 문법을 직접 설명하는 초등 학생" width="1266" height="2000" loading="lazy">
-        </picture>
-      </div>
-      <div class="zz-text reveal">
-        <p class="zz-no">03</p>
-        <h3 class="zz-title">Be a Teacher!<br>배운 문법을 내 말로 설명하기</h3>
-        <p>아는 것과 설명할 수 있는 것은 다릅니다. 학생이 직접 선생님이 되어 문법을 설명하고, 영어로 발표합니다.
-          설명하다 막히는 지점이 바로 다시 공부할 지점입니다.</p>
-      </div>
-    </div>
-
-    <!-- 지그재그 4 (좌우 반전) -->
-    <div class="zigzag-row zigzag-reverse">
-      <div class="zz-media img-zoom reveal">
-        <picture>
-          <source srcset="images/ai-lab.webp" type="image/webp">
-          <img src="images/ai-lab.jpg" alt="개인 컴퓨터 좌석에서 AI 영어 프로그램으로 학습하는 학생들" width="1600" height="899" loading="lazy">
-        </picture>
-      </div>
-      <div class="zz-text reveal">
-        <p class="zz-no">04</p>
-        <h3 class="zz-title">AI는 반복을,<br>선생님은 사람의 일을</h3>
-        <p>AI 수업에서 어휘·듣기·독해를 영역별 레벨로 학습하고, 틀린 문제는 다시 풀 때까지 반복합니다.
-          선생님은 수업이 끝날 때마다 바로 확인하고, 메타노트를 점검하며 공부 전략을 조정합니다.</p>
-      </div>
+    <div class="kids-callout">
+      <p>초등 기초 영어 독서가 필요하신가요?
+        <span>그림책 스토리텔링·다독관·소리 파닉스·도전 1000권으로 시작하는 키즈스토리랜드를 별도 안내합니다.</span>
+      </p>
+      <a href="kids.html">키즈스토리랜드 연계 안내 보기 →</a>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-     7) 성장 시스템 — 레벨테스트 → 반 배정 → 정기 평가 → 학부모 상담
-     ================================================================ -->
-<section class="section section-alt" id="system" aria-labelledby="system-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow">LEARNING SYSTEM</p>
-      <h2 class="section-title" id="system-title">입학부터 성장까지, 이렇게 관리합니다</h2>
-      <p class="section-lead">진단하고, 맞추고, 확인하고, 함께 나누는 과정이 계속 반복됩니다.</p>
-    </header>
-
-    <ol class="flow">
-      <li class="flow-step reveal">
-        <span class="flow-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><path d="M14 3v5h5"/><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M8.5 13l2 2 4-4"/></svg>
-        </span>
-        <p class="flow-no">01</p>
-        <h3>레벨테스트</h3>
-        <p>단어 · 문법 · 독해 · 듣기 · 쓰기를 영역별로 따로 진단합니다.</p>
-      </li>
-      <li class="flow-step reveal">
-        <span class="flow-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 0 1 0 7M18 14c1.8.8 3 2.7 3 5"/></svg>
-        </span>
-        <p class="flow-no">02</p>
-        <h3>맞춤 반 배정</h3>
-        <p>16단계 레벨 중 아이에게 맞는 단계에서 시작합니다. 같은 반이라도 영역별 진도는 다를 수 있습니다.</p>
-      </li>
-      <li class="flow-step reveal">
-        <span class="flow-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
-        </span>
-        <p class="flow-no">03</p>
-        <h3>정기 평가</h3>
-        <p>Monthly 테스트, 실전 같은 모의고사, 셀프 시험지 분석지와 메타노트로 약점을 다시 채웁니다.</p>
-      </li>
-      <li class="flow-step reveal">
-        <span class="flow-icon" aria-hidden="true">
-          <svg class="ico" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg>
-        </span>
-        <p class="flow-no">04</p>
-        <h3>학부모 상담</h3>
-        <p>매달 상담 전화로 이번 달 학습 상황과 다음 달 계획을 직접 말씀드리고, 아이가 쓰고 정리한 기록을 전해 드립니다.</p>
-      </li>
-    </ol>
-
-    <div class="levels-wrap reveal">
-      <h3 class="sub-title">16단계 레벨 시스템</h3>
-      <ul class="levels" aria-label="White부터 Purple까지 8색 2단계, 총 16단계">
-        <li style="--c:#FFFFFF">White 1·2</li>
-        <li style="--c:#E25C5C">Red 1·2</li>
-        <li style="--c:#F29A3A">Orange 1·2</li>
-        <li style="--c:#F2CF55">Yellow 1·2</li>
-        <li style="--c:#5DB176">Green 1·2</li>
-        <li style="--c:#4C93D9">Blue 1·2</li>
-        <li style="--c:#27386B">Navy 1·2</li>
-        <li style="--c:#7E4AA8">Purple 1·2</li>
-      </ul>
+<!-- ================= SECTION 03 · 원장 소개 ================= -->
+<section class="sec sec-soft" id="director">
+  <div class="wrap dir">
+    <div>
+      <p class="label">THE DIRECTOR · 20년의 영어교육</p>
+      <h2>20년의 영어교육 경험,<br>아이들의 성장과 함께 진화해 온 기록</h2>
+      <p class="quote">“같은 교실에서도<br>아이마다 배워야 할 것은 다릅니다.”</p>
+      <p class="dir-body">
+        아이의 현재 실력을 정확하게 진단하고, 부족한 영역을 찾아 개인별 학습 방향을 설계합니다.
+        신도림에서 20년 넘게 영어교육기관을 운영하며 그림책·원서 읽기에서 출발한 영어교육의 틀을 세워 왔고,
+        지금은 조슈아 영어교육 프로그램과 AI 학습관리로 중등 내신·수능까지 결과를 잇고 있습니다.
+      </p>
+      <p class="dir-body">
+        좋은 교재와 시스템이 아이를 가르치는 것이 아니라, 아이를 오래 본 선생님이 교재와 시스템을
+        아이에게 맞춰 쓰는 것이라고 믿습니다. 그래서 수업은 선생님이, 반복과 기록은 AI가 맡습니다.
+      </p>
+      <div class="stats">
+        <div><b>20년+</b><span>영어교육 경력</span></div>
+        <div><b>5개 과정</b><span>초등 고학년 ~ 중등</span></div>
+        <div><b>7단계</b><span>진단·코칭 학습 루프</span></div>
+      </div>
     </div>
-
-    <!-- 내신 분석 예시 -->
-    <figure class="card analysis reveal">
-      <div class="analysis-cover">
-        <picture>
-          <source srcset="images/exam-analysis-cover.webp" type="image/webp">
-          <img src="images/exam-analysis-cover.jpg" alt="중1~중3 영어시험 분석지 표지" width="708" height="1000" loading="lazy">
-        </picture>
+    <figure class="portrait">
+      <div class="portrait-frame">
+        <img src="images/director-main.jpg" alt="보스조슈아영어학원 제니퍼 원장 프로필 사진" loading="lazy">
       </div>
-      <div>
-        <figcaption>
-          <strong>내신 분석 예시 · 인근 중학교 1학년 2026학년도 2학기 중간고사</strong>
-          <span>보스조슈아영어학원 자체 분석 기준이며 학교 공식 분류가 아닙니다.</span>
-        </figcaption>
-        <div class="bars">
-          <div class="bar-row"><span class="bar-label">문법</span><span class="bar"><span style="--w:46%"></span></span><span class="bar-val">46%</span></div>
-          <div class="bar-row"><span class="bar-label">독해</span><span class="bar"><span style="--w:27%"></span></span><span class="bar-val">27%</span></div>
-          <div class="bar-row"><span class="bar-label">어휘</span><span class="bar"><span style="--w:18%"></span></span><span class="bar-val">18%</span></div>
-          <div class="bar-row"><span class="bar-label">의사소통</span><span class="bar"><span style="--w:9%"></span></span><span class="bar-val">9%</span></div>
-        </div>
-        <p class="analysis-note">문법·독해·어휘가 100점 중 91점. 그래서 문법의 기초 위에 어휘력과 독해력을 함께 쌓습니다. 중1부터 중3까지 학년별 영어시험 분석지를 따로 만들어 수업에 씁니다.</p>
-      </div>
+      <figcaption>
+        <b>제니퍼 원장 · Jennifer Kim</b>
+        대표 원장 · 김정란<br>
+        BOTH 보스조슈아영어학원
+      </figcaption>
     </figure>
   </div>
 </section>
 
-<!-- ================================================================
-     8) 교재 · 프로그램 — 카드마다 대표 이미지
-     ================================================================ -->
-<section class="section" id="books" aria-labelledby="books-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow">TEXTBOOKS &amp; PROGRAMS</p>
-      <h2 class="section-title" id="books-title">아이가 매달 받는 교재, 검증된 조슈아 프로그램</h2>
-      <p class="section-lead">단어장에서 만난 단어가 리딩 지문에서, 리딩에서 에세이로 이어집니다. 조슈아 교재 다섯 갈래와 학원이 직접 만드는 교재를 함께 소개합니다.</p>
-    </header>
+<!-- ================= SECTION 04 · 7대 차별점 ================= -->
+<section class="sec sec-navy" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">WHY BOTH JOSHUA</p>
+      <h2>보스조슈아영어의 일곱 가지</h2>
+      <p class="lead">유아부터 수능까지 한 줄로 이어지는 영어교육 위에서, 중등 내신과 수능을 함께 관리합니다.</p>
+    </div>
+    <div class="seven">
+      <article>
+        <b>01</b>
+        <h3>영어 원서 기반의 문해력</h3>
+        <p>그림책·챕터북·논픽션으로 읽은 것을 요약하고 근거를 들어 설명합니다.</p>
+      </article>
+      <article>
+        <b>02</b>
+        <h3>체계적인 문법과 서술형 학습</h3>
+        <p>문법을 외우지 않고 문장 속에서 이해한 뒤, 내 문장으로 쓰는 것까지 갑니다.</p>
+      </article>
+      <article>
+        <b>03</b>
+        <h3>영역별 개인 맞춤 학습</h3>
+        <p>단어·문법·독해·듣기·쓰기를 따로 진단하고, 아이별 진도와 목표를 관리합니다.</p>
+      </article>
+      <article>
+        <b>04</b>
+        <h3>AI 기반 학습 진단</h3>
+        <p>매일의 학습 기록과 오답을 데이터로 남겨 어디가 약한지 정확히 보여 줍니다.</p>
+      </article>
+      <article>
+        <b>05</b>
+        <h3>선생님의 개별 코칭</h3>
+        <p>기록을 바탕으로 방향을 잡고, 막힌 지점을 그 자리에서 짚어 줍니다.</p>
+      </article>
+      <article>
+        <b>06</b>
+        <h3>학교별 내신 분석</h3>
+        <p>인근 중학교 기출을 문항 단위로 분석해 학교·학년별 전략을 세웁니다.</p>
+      </article>
+      <article>
+        <b>07</b>
+        <h3>수능을 준비하는 중등 영어</h3>
+        <p>중등에서 끝나지 않도록 수능형 지문과 고난도 독해까지 미리 다집니다.</p>
+      </article>
+    </div>
+    <p class="seven-note">※ 실제 시작 단계와 수업 구성은 레벨테스트 결과와 상담으로 결정합니다.</p>
+  </div>
+</section>
 
-    <div class="cover-grid">
-      <!-- 교재 1: 1등급 단어장 (표지 사진 출처: 열림프린팅 상품 이미지) -->
-      <article class="card book reveal">
-        <div class="book-cover img-zoom">
-          <picture>
-            <source srcset="images/book-vocab.webp" type="image/webp">
-            <img src="images/book-vocab.jpg" alt="조슈아영어 1등급 단어장 1권 표지" width="750" height="1000" loading="lazy">
-          </picture>
+<!-- ================= SECTION 05 · 교육과정 ================= -->
+<section class="sec" id="curriculum">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">CURRICULUM</p>
+      <h2>학년과 목적에 맞는 다섯 과정,<br>그리고 영역별 관리</h2>
+      <p class="lead">
+        초등 고학년부터 예비중·중등까지, 아이의 지금 위치에서 시작해 내신과 수능으로 이어지는 길을
+        안내합니다.
+      </p>
+    </div>
+
+    <div class="tracks">
+      <article class="track">
+        <div>
+          <h3>초등 고학년 과정</h3>
+          <p class="who">초등 고학년</p>
         </div>
-        <div class="book-body">
-          <p class="book-tag">어휘 · 16단계</p>
+        <p class="goal">원서 정독과 기초 문법으로 중등 영어의 바탕을 만듭니다.</p>
+        <p class="detail"><b>수업 내용</b> · 원서 정독 · 기초 문법 · 리딩·단어 습관 · 학교 영어 관리<br>
+          읽는 힘을 먼저 잡고, 문법을 문장 속에서 이해하도록 이끕니다.</p>
+      </article>
+      <article class="track">
+        <div>
+          <h3>예비중 과정</h3>
+          <p class="who">초6 ~ 중1</p>
+        </div>
+        <p class="goal">중학교 내신의 출발점. 문법과 서술형을 미리 준비합니다.</p>
+        <p class="detail"><b>수업 내용</b> · 문법 120강 · 단어 16단계 · 내신 에세이 입문 · 시험 분석 예습<br>
+          중1 첫 시험에서 흔들리지 않도록 교과서 밖 문법과 서술형을 함께 다집니다.</p>
+      </article>
+      <article class="track">
+        <div>
+          <h3>중등 과정</h3>
+          <p class="who">중1 ~ 중3</p>
+        </div>
+        <p class="goal">내신 대비와 수능형 독해를 동시에 관리합니다.</p>
+        <p class="detail"><b>수업 내용</b> · 학교별 내신 대비 · 실전 모의고사 · 오답 분석 · 수능형 지문<br>
+          학교 시험 범위에 맞춘 서술형·수행평가와 정기 평가를 함께 챙깁니다.</p>
+      </article>
+      <article class="track">
+        <div>
+          <h3>PRIME CLASS</h3>
+          <p class="who">내신·수능 1등급 목표</p>
+        </div>
+        <p class="goal">개인별 진단과 맞춤 수업으로 취약점을 집중 관리합니다.</p>
+        <p class="detail"><b>운영</b> · 화·목 저녁 7:00~9:00 · 예비중·중학생 추천<br>
+          1등급을 목표로 하는 학생을 위해 진도보다 완성도에 집중합니다.</p>
+      </article>
+      <article class="track">
+        <div>
+          <h3>영어 원서읽기 연계 과정</h3>
+          <p class="who">키즈스토리랜드 정독관 연계</p>
+        </div>
+        <p class="goal">원서 읽기의 뿌리를 학원 본원 수업으로 그대로 이어받습니다.</p>
+        <p class="detail"><b>연계</b> · 다독관 → 정독관 → 본원<br>
+          챕터북·논픽션을 읽고 요약·근거 쓰기까지 해 본 아이가 본원에서 문법·내신·수능형 독해로 넘어갑니다.</p>
+      </article>
+    </div>
+
+    <div class="prog-head">
+      <h3>조슈아 5대 프로그램</h3>
+      <span>단어 → 문법 → 리딩 → 에세이 → 내신, 다섯 갈래로 나누어 진도를 따로 관리합니다.</span>
+    </div>
+    <div class="progs">
+      <article class="prog">
+        <p class="no">01</p>
+        <div>
           <h4>1등급 단어장</h4>
-          <p>16단계 · 9,000여 개 필수 단어 · 원어민 음성 18,000+. 듣고, 따라 읽고, 써 보며 익힌 뒤 다음 수업에서 바로 확인합니다.</p>
+          <span class="spec">16단계 · 9,000+ 단어 · 18,000+ 음성</span>
         </div>
+        <p>단어를 듣고, 따라 읽고, 써 보며 내 것으로 만듭니다. 다음 수업에서 바로 확인하고, 단어장에서 만난 단어를 리딩 지문에서 다시 만납니다.</p>
       </article>
-      <!-- 교재 2: 문법 · 내 문장 -->
-      <article class="card book reveal">
-        <div class="book-cover img-zoom">
-          <picture>
-            <source srcset="images/book-grammar.webp" type="image/webp">
-            <img src="images/book-grammar.jpg" alt="조슈아영어 Grammar 1-1 교재 표지" width="750" height="1000" loading="lazy">
-          </picture>
-        </div>
-        <div class="book-body">
-          <p class="book-tag">문법 · 120강</p>
+      <article class="prog">
+        <p class="no">02</p>
+        <div>
           <h4>문법 · 내 문장</h4>
-          <p>AI 강의로 개념을 잡고 문법책에 정리한 뒤, 배운 문법으로 직접 문장을 만들고 고칩니다. 초등 60강 · 중등 120강.</p>
+          <span class="spec">개념 → 문장 → 내 말로 설명</span>
         </div>
+        <p>개념을 배우고 끝나지 않습니다. 배운 문법으로 직접 문장을 만들고 고치며, 아는 것을 내 말로 설명하는 힘까지 기릅니다.</p>
       </article>
-      <!-- 교재 3: 수준별 리딩 -->
-      <article class="card book reveal">
-        <div class="book-cover img-zoom">
-          <picture>
-            <source srcset="images/book-reading.webp" type="image/webp">
-            <img src="images/book-reading.jpg" alt="조슈아영어 Reading 1-1 교재 표지" width="750" height="1000" loading="lazy">
-          </picture>
-        </div>
-        <div class="book-body">
-          <p class="book-tag">리딩 · 72권</p>
+      <article class="prog">
+        <p class="no">03</p>
+        <div>
           <h4>수준별 리딩</h4>
-          <p>720개 수준별 지문. 해석 · 빈칸 · 어순 · 영작으로 깊이 읽고, 단어장에서 만난 단어를 글에서 다시 만납니다.</p>
+          <span class="spec">720개 수준별 지문</span>
         </div>
+        <p>재미있는 이야기부터 수능형 지문까지. 해석·빈칸·어순·영작으로 깊이 읽고, 읽은 내용을 근거를 들어 정리합니다.</p>
       </article>
-      <!-- 교재 4: 단계별 에세이 -->
-      <article class="card book reveal">
-        <div class="book-cover img-zoom">
-          <picture>
-            <source srcset="images/book-writing.webp" type="image/webp">
-            <img src="images/book-writing.jpg" alt="조슈아영어 Writing 1-1 교재 표지" width="750" height="1000" loading="lazy">
-          </picture>
-        </div>
-        <div class="book-body">
-          <p class="book-tag">에세이 · 3단계</p>
+      <article class="prog">
+        <p class="no">04</p>
+        <div>
           <h4>단계별 에세이</h4>
-          <p>초급 1문단 → 중급 2문단 → 고급 3문단. 강의 영상으로 배우고, 브레인스토밍 → 초고 → 첨삭 → 다시 쓰기로 완성합니다.</p>
+          <span class="spec">1문단 → 2문단 → 3문단</span>
         </div>
+        <p>강의 영상으로 배우고, 브레인스토밍 → 초고 → 첨삭 → 다시 쓰기로 완성합니다. 초급 1문단에서 고급 3문단까지 단계적으로 늘려 갑니다.</p>
       </article>
-      <!-- 교재 5: 메타노트 -->
-      <article class="card book reveal">
-        <div class="book-cover img-zoom">
-          <picture>
-            <source srcset="images/book-metanote.webp" type="image/webp">
-            <img src="images/book-metanote.jpg" alt="조슈아영어 메타노트 표지" width="750" height="1000" loading="lazy">
-          </picture>
+      <article class="prog">
+        <p class="no">05</p>
+        <div>
+          <h4>내신 대비 · 내신 에세이</h4>
+          <span class="spec">학교 시험 범위 맞춤</span>
         </div>
-        <div class="book-body">
-          <p class="book-tag">오답 기록</p>
-          <h4>메타노트</h4>
-          <p>영역별 오답을 직접 기록하고 선생님이 확인합니다. 한 달 기록이 실력이 됩니다.</p>
-        </div>
+        <p>우리 학교 시험 범위에 맞춰 서술형과 내신 에세이까지 써 보고, 틀린 것은 다시 잡습니다. 수행평가도 함께 준비합니다.</p>
       </article>
     </div>
 
-    <p class="roadmap-note reveal">※ 조슈아 교재는 인쇄 거래처(열림프린팅)에서 찍어 학원에서 아이들에게 나눠 줍니다. 파닉스 to 리딩 STARTER 1~3, GRAMMAR X Book 1~4, Jazz Chants Book 1·2, 그림책 · 원서 워크북은 학원이 직접 만들어 함께 씁니다.</p>
-    <p class="roadmap-note reveal">※ 내신 대비 · 내신 에세이는 우리 학교 시험 범위에 맞춰 서술형 · 내신 에세이까지 쓰고 틀린 것을 다시 잡습니다.</p>
-  </div>
-</section>
-
-<!-- ================================================================
-     10) 수업 현장 갤러리 — 사진을 누르면 크게 보기 (라이트박스)
-     사진 추가: <li> 하나를 복사해 data-full / img / 설명만 바꾸면 됩니다.
-     ================================================================ -->
-<section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow">CLASS GALLERY</p>
-      <h2 class="section-title" id="gallery-title">수업 현장</h2>
-      <p class="section-lead">사진을 누르면 크게 볼 수 있습니다.</p>
-    </header>
-
-    <ul class="gallery">
-      <li class="g-wide"><button type="button" class="g-item" data-full="images/class-group-study.jpg" data-caption="보스조슈아영어학원 수업 시간"><picture><source srcset="images/class-group-study.webp" type="image/webp"><img src="images/class-group-study.jpg" alt="보스조슈아영어학원 강의실에서 수업하는 학생들" width="1600" height="901" loading="lazy"></picture></button></li>
-      <li class="g-tall"><button type="button" class="g-item" data-full="images/vocab-walking.jpg" data-caption="여름특강 · 걸으면서 단어 외우기"><picture><source srcset="images/vocab-walking.webp" type="image/webp"><img src="images/vocab-walking.jpg" alt="복도를 걸으며 단어를 외우는 여름특강 학생들" width="1020" height="1814" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/class-hands-up.jpg" data-caption="손 들고 참여하는 수업"><picture><source srcset="images/class-hands-up.webp" type="image/webp"><img src="images/class-hands-up.jpg" alt="손을 들고 발표하려는 학생들 (얼굴 모자이크)" width="1428" height="1071" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/summer-level-game.jpg" data-caption="여름특강 · 레벨별 게임으로 포인트 얻기"><picture><source srcset="images/summer-level-game.webp" type="image/webp"><img src="images/summer-level-game.jpg" alt="레벨별 단어 게임을 하는 여름특강 수업" width="1600" height="900" loading="lazy"></picture></button></li>
-      <li class="g-tall"><button type="button" class="g-item" data-full="images/whiteboard-writing.jpg" data-caption="화이트보드에 직접 쓰며 설명하기"><picture><source srcset="images/whiteboard-writing.webp" type="image/webp"><img src="images/whiteboard-writing.jpg" alt="화이트보드에 영어 문장을 쓰는 학생의 뒷모습" width="1126" height="2000" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/ai-study-middle.jpg" data-caption="중등 AI 학습 시간"><picture><source srcset="images/ai-study-middle.webp" type="image/webp"><img src="images/ai-study-middle.jpg" alt="컴퓨터로 AI 영어 학습을 하는 중학생들" width="1600" height="900" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/students-books.jpg" data-caption="교재를 들고 모인 학생들"><picture><source srcset="images/students-books.webp" type="image/webp"><img src="images/students-books.jpg" alt="교재를 들고 모인 학생들 (얼굴 모자이크)" width="1428" height="1071" loading="lazy"></picture></button></li>
-      <li class="g-tall"><button type="button" class="g-item" data-full="images/vocab-writing.jpg" data-caption="여름특강 · 깜지 쓰며 단어 외우기"><picture><source srcset="images/vocab-writing.webp" type="image/webp"><img src="images/vocab-writing.jpg" alt="종이에 단어를 반복해 쓰며 외우는 학생들" width="918" height="1632" loading="lazy"></picture></button></li>
-      <li class="g-wide"><button type="button" class="g-item" data-full="images/kids-lobby.jpg" data-caption="키즈스토리랜드 다독관"><picture><source srcset="images/kids-lobby.webp" type="image/webp"><img src="images/kids-lobby.jpg" alt="그림책 서가가 둘러싼 키즈스토리랜드 다독관 로비" width="1600" height="901" loading="lazy"></picture></button></li>
-      <li class="g-tall"><button type="button" class="g-item" data-full="images/kids-activity.jpg" data-caption="다독관 · 몸으로 표현하는 스토리 활동"><picture><source srcset="images/kids-activity.webp" type="image/webp"><img src="images/kids-activity.jpg" alt="인형을 활용해 이야기 활동을 하는 다독관 아이들" width="1126" height="2000" loading="lazy"></picture></button></li>
-      <li class="g-tall"><button type="button" class="g-item" data-full="images/speaking-practice.jpg" data-caption="영어 발표 연습"><picture><source srcset="images/speaking-practice.webp" type="image/webp"><img src="images/speaking-practice.jpg" alt="교탁 앞에서 영어 발표를 준비하는 학생" width="1126" height="2000" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/childrens-day-door.jpg" data-caption="어린이날 꾸미기"><picture><source srcset="images/childrens-day-door.webp" type="image/webp"><img src="images/childrens-day-door.jpg" alt="하트 장식으로 꾸민 학원 출입문" width="1600" height="901" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/study-room.jpg" data-caption="자습실"><picture><source srcset="images/study-room.webp" type="image/webp"><img src="images/study-room.jpg" alt="개인 좌석이 있는 자습실" width="1600" height="1200" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/library2.jpg" data-caption="원서 읽기관"><picture><source srcset="images/library2.webp" type="image/webp"><img src="images/library2.jpg" alt="원서가 가득한 원서 읽기관" width="1600" height="901" loading="lazy"></picture></button></li>
-      <li><button type="button" class="g-item" data-full="images/info-desk.jpg" data-caption="안내 데스크"><picture><source srcset="images/info-desk.webp" type="image/webp"><img src="images/info-desk.jpg" alt="보스조슈아영어학원 안내 데스크" width="1600" height="1200" loading="lazy"></picture></button></li>
-      <li class="g-wide"><button type="button" class="g-item" data-full="images/seminar-02.jpg" data-caption="9월 학부모 설명회"><picture><source srcset="images/seminar-02.webp" type="image/webp"><img src="images/seminar-02.jpg" alt="강의실에서 진행된 학부모 설명회" width="1600" height="1200" loading="lazy"></picture></button></li>
-    </ul>
-  </div>
-</section>
-
-<!-- 라이트박스 (사진 크게 보기 창) -->
-<dialog class="lightbox" id="lightbox" aria-label="사진 크게 보기">
-  <figure>
-    <img src="" alt="" id="lb-img">
-    <figcaption id="lb-cap"></figcaption>
-  </figure>
-  <button type="button" class="lb-btn lb-close" aria-label="닫기"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <button type="button" class="lb-btn lb-prev" aria-label="이전 사진"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-  <button type="button" class="lb-btn lb-next" aria-label="다음 사진"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-</dialog>
-
-<!-- ================================================================
-     11) 수업 영상 (네이비 배경)
-     - PC: 화면에 보이면 자동재생(음소거·반복) / 모바일: 썸네일 + 눌러서 재생
-     ================================================================ -->
-<section class="section section-navy" id="videos" aria-labelledby="videos-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow eyebrow-light">CLASS VIDEOS</p>
-      <h2 class="section-title" id="videos-title">영상으로 보는 수업</h2>
-      <p class="section-lead section-lead-light">설명하고, 발표하고, 함께 읽는 실제 수업 장면입니다.</p>
-    </header>
-
-    <div class="video-grid">
-      <figure class="video-card video-card-wide reveal">
-        <div class="video-frame">
-          <video muted loop playsinline preload="none" poster="images/poster-class-explain-g6.jpg" data-src="videos/class-explain-g6.mp4" aria-label="초6 학생이 짝에게 설명하는 수업 영상"></video>
-          <button type="button" class="video-play" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-        </div>
-        <figcaption>초6 · 읽은 내용을 친구에게 설명하기</figcaption>
-      </figure>
-      <figure class="video-card reveal">
-        <div class="video-frame video-frame-tall">
-          <video muted loop playsinline preload="none" poster="images/poster-grammar-board-g6.jpg" data-src="videos/grammar-board-g6.mp4" aria-label="배운 문법을 화이트보드에 설명하는 영상"></video>
-          <button type="button" class="video-play" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-        </div>
-        <figcaption>배운 문법을 내 언어로 설명하다</figcaption>
-      </figure>
-      <figure class="video-card reveal">
-        <div class="video-frame video-frame-tall">
-          <video muted loop playsinline preload="none" poster="images/poster-middle-presentation.jpg" data-src="videos/middle-presentation.mp4" aria-label="중학생 영어 발표 영상"></video>
-          <button type="button" class="video-play" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-        </div>
-        <figcaption>중학생 영어 발표</figcaption>
-      </figure>
-      <figure class="video-card video-card-wide reveal">
-        <div class="video-frame">
-          <video muted loop playsinline preload="none" poster="images/poster-summer-camp-promo.jpg" data-src="videos/summer-camp-promo.mp4" aria-label="2026 여름방학 영어 미션캠프 영상"></video>
-          <button type="button" class="video-play" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-        </div>
-        <figcaption>2026 여름방학 영어 미션캠프 “WORD QUEST”</figcaption>
-      </figure>
+    <div class="roadmap">
+      <h3>8가지 색, 16단계 레벨 로드맵</h3>
+      <p class="sub">레벨테스트로 지금 위치를 확인하고, 우리 아이에게 맞는 단계부터 시작합니다.</p>
+      <div class="levels">
+        <div class="lv"><div class="chip" style="background:#FFFFFF;color:#4A5568;border-bottom:1px solid #E6EAF1">WHITE</div><div class="num">1 · 2</div><div class="gr">초등</div></div>
+        <div class="lv"><div class="chip" style="background:#E9423B;color:#fff">RED</div><div class="num">3 · 4</div><div class="gr">중1</div></div>
+        <div class="lv"><div class="chip" style="background:#F28B2B;color:#fff">ORANGE</div><div class="num">5 · 6</div><div class="gr">중2</div></div>
+        <div class="lv"><div class="chip" style="background:#F2C200;color:#3B3000">YELLOW</div><div class="num">7 · 8</div><div class="gr">중3</div></div>
+        <div class="lv"><div class="chip" style="background:#2E9E63;color:#fff">GREEN</div><div class="num">9 · 10</div><div class="gr">중3·고1</div></div>
+        <div class="lv"><div class="chip" style="background:#1D4ED8;color:#fff">BLUE</div><div class="num">11 · 12</div><div class="gr">고1</div></div>
+        <div class="lv"><div class="chip" style="background:#132A45;color:#fff">NAVY</div><div class="num">13 · 14</div><div class="gr">고2</div></div>
+        <div class="lv"><div class="chip" style="background:#6B3FA0;color:#fff">PURPLE</div><div class="num">15 · 16</div><div class="gr">고3</div></div>
+      </div>
+      <p class="roadmap-note">※ 레벨 이름과 단계 구분은 조슈아 프로그램 기준이며, 실제 배정은 레벨테스트 결과로 결정합니다.</p>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-     12) 설명회 · 소식 — 카드 슬라이더
-     (학부모 후기 자료가 없어, 실제 진행한 설명회·개강 소식으로 구성)
-     ================================================================ -->
-<section class="section section-alt" id="news" aria-labelledby="news-title">
-  <div class="container">
-    <header class="section-head section-head-row reveal">
+<!-- ================= SECTION 06 · AI 학습관리와 개별 코칭 ================= -->
+<section class="sec sec-soft" id="coaching">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">AI COACHING · TEACHING → COACHING</p>
+      <h2>Teaching에서 Coaching으로</h2>
+      <p class="lead">
+        AI가 반복과 기록을 맡고, 선생님이 방향과 코칭을 맡습니다.
+        사람이 잘하는 일과 AI가 잘하는 일을 나누니, 아이 한 명에게 쓰는 시간이 더 길어집니다.
+      </p>
+    </div>
+
+    <div class="teach">
+      <div class="teach-col teach-ai">
+        <h3>AI SYSTEM</h3>
+        <ul>
+          <li>영역별 학습 진단</li>
+          <li>개인별 반복 학습</li>
+          <li>오답 관리 · 틀린 문제 재학습</li>
+          <li>학습 데이터 기록</li>
+          <li>음성 및 학습 결과 확인</li>
+        </ul>
+      </div>
+      <div class="teach-col teach-tc">
+        <h3>TEACHER COACHING</h3>
+        <ul>
+          <li>취약점 분석</li>
+          <li>개인별 학습 방향 설정</li>
+          <li>문법 및 독해 지도</li>
+          <li>서술형과 영작 피드백</li>
+          <li>학습 동기부여</li>
+          <li>학부모 상담</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <h3>우리 아이 하루 5 STEP</h3>
+      <p class="sub">오늘 무엇을 했는지, 어디가 약한지 학부모님도 휴대폰으로 함께 봅니다.</p>
+      <div class="steps">
+        <article class="step">
+          <b>STEP 1</b>
+          <h4>단어 확인</h4>
+          <p>어제 공부한 단어를 수업 시작과 동시에 확인합니다.</p>
+        </article>
+        <article class="step">
+          <b>STEP 2</b>
+          <h4>나만의 오늘 과제</h4>
+          <p>내 레벨에 맞는 학습이 오늘의 과제로 이어집니다.</p>
+        </article>
+        <article class="step step-now">
+          <b>STEP 3</b>
+          <h4>선생님 1:1 코칭</h4>
+          <p>막힌 곳을 그 자리에서 짚어 주는 시간입니다.</p>
+        </article>
+        <article class="step">
+          <b>STEP 4</b>
+          <h4>집에서 듣고 따라 읽기</h4>
+          <p>원어민 발음으로 복습합니다. 짧고 부담 없는 양입니다.</p>
+        </article>
+        <article class="step">
+          <b>STEP 5</b>
+          <h4>학부모님 확인</h4>
+          <p>오늘의 공부를 학부모 휴대폰으로 한눈에 확인합니다.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="loop">
+      <h3>7단계 학습 루프 <span>진단에서 코칭까지, 계속 돌아갑니다</span></h3>
+      <div class="loop-line">
+        <i>진단</i><em>→</em><i>학습 설계</i><em>→</em><i>학습 실행</i><em>→</em><i>평가</i>
+        <em>→</em><i>오답 분석</i><em>→</em><i>재학습</i><em>→</em><i>개별 코칭</i>
+      </div>
+      <p class="loop-note">틀린 것을 그날 끝내지 않고, 잊기 전에 다시 만나게 합니다. 한 달의 기록이 다음 달 학습 설계의 근거가 됩니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 07 · 내신 및 수능 대비 ================= -->
+<section class="sec" id="exam">
+  <div class="wrap exam">
+    <div>
+      <p class="label">SCHOOL EXAM · 수능</p>
+      <h2>인근 중학교 시험을 분석해,<br>내신과 수능을 함께 준비합니다</h2>
+      <p class="lead" style="margin-top:18px;font-size:15px;color:var(--body);line-height:1.9">
+        아이가 다니는 학교의 시험이 어떤 문항으로 나오는지부터 확인합니다.
+        확인되지 않은 성적이나 후기는 내세우지 않고, 실제 분석 자료와 준비 과정으로 보여 드립니다.
+      </p>
+      <div class="exam-list">
+        <div>
+          <h3>학교별 시험 분석</h3>
+          <p>인근 중학교 기출을 문법·독해·어휘·의사소통으로 나누어 배점과 출제 특징을 정리합니다. 학년별 분석지는 수업 자료로 그대로 씁니다.</p>
+        </div>
+        <div>
+          <h3>서술형 · 수행평가</h3>
+          <p>조건 영작과 문장 전환처럼 감점이 큰 유형을 미리 써 보고 고칩니다. 수행평가는 학교 일정에 맞춰 준비합니다.</p>
+        </div>
+        <div>
+          <h3>실전 모의고사</h3>
+          <p>정해진 시간 안에 실제 시험과 같은 조건으로 풀어, 시험장에서의 긴장을 줄입니다.</p>
+        </div>
+        <div>
+          <h3>오답 관리 · 취약점 보완</h3>
+          <p>셀프 시험지 분석지와 메타노트로 틀린 이유를 적고, 다시 풀 때까지 반복합니다.</p>
+        </div>
+        <div>
+          <h3>수능으로 이어지는 독해</h3>
+          <p>중등에서 끝나지 않도록 수능형 지문과 고난도 독해를 함께 다져, 고등 진학 후의 공백을 줄입니다.</p>
+        </div>
+      </div>
+    </div>
+    <aside class="analysis">
+      <img src="images/exam-analysis-cover.jpg" alt="중1~중3 영어시험 분석지 표지" loading="lazy">
+      <div class="analysis-body">
+        <b>ANALYSIS EXAMPLE</b>
+        <h3>중1 · 2026학년도 2학기 중간고사 영역 비중</h3>
+        <p class="bar"><span>문법</span><span class="track"><i style="width:46%"></i></span><span>46%</span></p>
+        <p class="bar"><span>독해</span><span class="track"><i style="width:27%"></i></span><span>27%</span></p>
+        <p class="bar"><span>어휘</span><span class="track"><i style="width:18%"></i></span><span>18%</span></p>
+        <p class="bar"><span>의사소통</span><span class="track"><i style="width:9%"></i></span><span>9%</span></p>
+        <p class="fine">보스조슈아영어학원 자체 분석 기준이며 학교 공식 분류가 아닙니다. 문법·독해·어휘가 100점 중 91점이기 때문에, 문법의 기초 위에 어휘력과 독해력을 함께 쌓습니다.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= SECTION 08 · 조슈아 교재 · AI 학습 시스템 ================= -->
+<section class="sec sec-soft" id="contents">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">JOSHUA TEXTBOOKS · AI SYSTEM</p>
+      <h2>매달 손에 쥐는 교재와,<br>그 교재를 움직이는 AI 학습 시스템</h2>
+      <p class="lead">조슈아 실물 교재 5종과 AI 학습 시스템은 한 세트입니다. 교재에서 만난 단어·문법·지문·에세이가 그날의 학습 기록이 되고, 그 기록이 다음 수업과 다음 교재로 이어집니다.</p>
+    </div>
+
+    <div class="c-block">
+      <h3>조슈아 실물 교재 5종 <span>매달 아이가 직접 받아 쓰는 교재</span></h3>
+      <div class="jcover">
+        <figure>
+          <img src="images/book-vocab.jpg" alt="조슈아영어 1등급 단어장 1 표지" loading="lazy">
+          <figcaption>1등급 단어장<span>16단계 · 9,000+ 단어</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/book-grammar.jpg" alt="조슈아 Grammar 1-1 표지" loading="lazy">
+          <figcaption>Grammar<span>문법 · 내 문장</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/book-reading.jpg" alt="조슈아 Reading 1-1 표지" loading="lazy">
+          <figcaption>Reading<span>720개 수준별 지문</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/book-writing.jpg" alt="조슈아 Writing 1-1 표지" loading="lazy">
+          <figcaption>Writing<span>1 → 2 → 3문단 에세이</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/book-metanote.jpg" alt="조슈아 메타노트 표지" loading="lazy">
+          <figcaption>메타노트<span>영역별 오답 기록</span></figcaption>
+        </figure>
+      </div>
+      <p class="c-note">단어장 → Grammar → Reading → Writing → 메타노트로 이어집니다. 메타노트는 틀린 문제와 그 이유를 아이 손으로 적는 오답 기록장입니다.</p>
+    </div>
+
+    <div class="c-block">
+      <h3>조슈아 AI 학습 시스템 <span>교재·수업·집 복습을 하나로 잇는 학습관리</span></h3>
+      <div class="sys">
+        <article><b>영역별 진단</b><span>단어·문법·리딩·에세이·내신을 나누어 지금 어디가 약한지 확인합니다.</span></article>
+        <article><b>교재와 연동된 반복 학습</b><span>오늘 배운 단어장과 리딩 지문이 그날의 반복 학습으로 이어집니다.</span></article>
+        <article><b>오답 재학습</b><span>틀린 문제는 메타노트에 남기고, 다시 풀 때까지 같은 자리에서 만납니다.</span></article>
+        <article><b>학부모 확인</b><span>오늘의 학습 기록을 학부모님 휴대폰으로 함께 봅니다.</span></article>
+      </div>
+      <p class="c-note">※ 시스템 화면과 학생 계정, 학부모 확인 방법은 입학 후 안내합니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 09 · 수업 현장 · 설명회 · 블로그 ================= -->
+<section class="sec" id="class">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">CLASS STORY · SEMINAR</p>
+      <h2>수업 현장과 학부모 설명회</h2>
+      <p class="lead">교실의 구조와 수업 방식, 그리고 설명회에서 학부모님께 직접 말씀드린 내용을 함께 담았습니다.</p>
+    </div>
+
+    <div class="gallery">
+      <figure class="shot wide">
+        <img src="images/seminar-ai.jpg" alt="학부모 설명회에서 AI 시대 영어교육을 강의하시는 제니퍼 원장" loading="lazy">
+        <figcaption>학부모 설명회 · AI 시대 강의</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/seminar-2.jpg" alt="설명회에서 학습 데이터 화면을 설명하시는 제니퍼 원장" loading="lazy">
+        <figcaption>설명회 · 학습 데이터 설명</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/seminar-3.jpg" alt="설명회장에서 강의를 듣는 학부모들" loading="lazy">
+        <figcaption>설명회 · 학부모님과 함께</figcaption>
+      </figure>
+      <figure class="shot wide">
+        <img src="images/class-computer.jpg" alt="모니터와 헤드셋을 갖춘 영어 컴퓨터 교실" loading="lazy">
+        <figcaption>AI 영어 컴퓨터실</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/class-lesson.jpg" alt="화면 자료로 설명하는 수업 장면" loading="lazy">
+        <figcaption>수업 장면 · 판서와 설명</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/class-hands.jpg" alt="질문에 손을 들어 답하는 수업 장면" loading="lazy">
+        <figcaption>수업 장면 · 손 들고 발표</figcaption>
+      </figure>
+      <figure class="shot wide">
+        <img src="images/class-wide.jpg" alt="책상이 넓게 배치된 교실 전경" loading="lazy">
+        <figcaption>교실 전경 · 소수정예 수업</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/class-coaching.jpg" alt="한 명씩 화면을 짚어 주는 개별 코칭 장면" loading="lazy">
+        <figcaption>수업 장면 · 개별 코칭</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/class-reading.jpg" alt="책을 펼쳐 들고 함께 읽는 다독 수업 장면" loading="lazy">
+        <figcaption>다독 수업 · 책으로 이야기하기</figcaption>
+      </figure>
+    </div>
+    <p class="rights">※ 사진 속 아이들의 얼굴은 초상권 보호를 위해 모두 가림 처리했습니다.</p>
+
+    <div class="seminar">
       <div>
-        <p class="eyebrow">NEWS</p>
-        <h2 class="section-title" id="news-title">설명회 · 소식</h2>
+        <h3>설명회에서 다루는 것</h3>
+        <p>
+          학년별 영어 로드맵, 인근 중학교 시험 분석, AI 학습관리가 실제 수업에서 어떻게 쓰이는지,
+          그리고 예비중·중등 시기에 무엇을 먼저 준비해야 하는지를 학부모님 눈높이로 설명합니다.
+          일정이 정해지면 블로그와 학원 안내로 먼저 알려 드립니다.
+        </p>
       </div>
-      <div class="slider-nav">
-        <button type="button" class="slider-btn" data-dir="-1" aria-label="이전 소식"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button type="button" class="slider-btn" data-dir="1" aria-label="다음 소식"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-      </div>
-    </header>
-
-    <div class="slider" aria-roledescription="carousel" aria-label="설명회와 소식">
-      <ul class="slider-track" tabindex="0">
-        <li class="card news-card">
-          <div class="news-img img-zoom"><picture><source srcset="images/news-prime.webp" type="image/webp"><img src="images/news-prime.jpg" alt="PRIME CLASS 12월 개강 안내 포스터" width="800" height="1000" loading="lazy"></picture></div>
-          <div class="news-body">
-            <span class="badge">모집 · 12월 개강</span>
-            <h3>PRIME CLASS</h3>
-            <p>화·목 저녁 7:00~9:00. 수능·내신 1등급 목표, 개인별 진단 · 맞춤 수업 · 취약점 집중 관리. 예비중·중학생 추천.</p>
-          </div>
-        </li>
-        <li class="card news-card">
-          <div class="news-img img-zoom"><picture><source srcset="images/news-ipsi.webp" type="image/webp"><img src="images/news-ipsi.jpg" alt="11월 20일 신도림 입시설명회 전석 마감 안내" width="800" height="1000" loading="lazy"></picture></div>
-          <div class="news-body">
-            <span class="badge badge-past">종료 · 11월 20일</span>
-            <h3>신도림 입시설명회 · 전석 마감</h3>
-            <p>2028 대입 개편, 고교 선택, 내신과 수능을 함께 준비하는 학년별 영어 로드맵을 다뤘습니다.</p>
-          </div>
-        </li>
-        <li class="card news-card">
-          <div class="news-img img-zoom"><picture><source srcset="images/news-middle.webp" type="image/webp"><img src="images/news-middle.jpg" alt="예비중 학부모 설명회 포스터" width="707" height="1000" loading="lazy"></picture></div>
-          <div class="news-body">
-            <span class="badge badge-past">종료 · 11월 12일</span>
-            <h3>예비중 학부모 설명회</h3>
-            <p>“중등 영어, 문법·실력·관리의 3박자로.” 학년별 시험 분석과 입학 전 준비 순서를 나눴습니다. 12월부터 예비중 Class(화·목 5시/7시) 개강.</p>
-          </div>
-        </li>
-        <li class="card news-card">
-          <div class="news-img img-zoom"><picture><source srcset="images/seminar-01.webp" type="image/webp"><img src="images/seminar-01.jpg" alt="9월 학부모 설명회에서 발표하는 원장" width="1600" height="900" loading="lazy"></picture></div>
-          <div class="news-body">
-            <span class="badge badge-past">종료 · 9월 4일</span>
-            <h3>보스조슈아 학부모 설명회</h3>
-            <p>AI를 더한 보스조슈아영어의 학습 시스템과 레벨별 공부 방법을 소개했습니다.</p>
-          </div>
-        </li>
-        <li class="card news-card">
-          <div class="news-img img-zoom"><picture><source srcset="images/news-summer.webp" type="image/webp"><img src="images/news-summer.jpg" alt="2026 여름방학 영어 미션캠프 포스터" width="707" height="1000" loading="lazy"></picture></div>
-          <div class="news-body">
-            <span class="badge badge-past">종료 · 8월 4일~14일</span>
-            <h3>여름방학 영어 미션캠프</h3>
-            <p>마왕 VOCABUS에게서 사라진 단어를 되찾는 10일간의 어휘 집중 특강. See it → Say it → Match it → Use it → Beat it.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-    <div class="slider-dots" aria-hidden="true"></div>
-  </div>
-</section>
-
-<!-- ================================================================
-     13) 네이버 블로그 바로가기 카드
-     ================================================================ -->
-<section class="section" id="blog" aria-labelledby="blog-title">
-  <div class="container">
-    <header class="section-head section-head-row reveal">
       <div>
-        <p class="eyebrow">BLOG</p>
-        <h2 class="section-title" id="blog-title">블로그에서 더 자세히</h2>
-        <p class="section-lead">학부모님이 실제로 묻는 영어 공부 질문에 원장이 직접 답합니다. 새 글이 매일 올라옵니다.</p>
+        <h3>블로그에서 더 자세히</h3>
+        <div class="posts">
+          <a class="post" href="https://bothjoshua.com/blog/2026-12-02-pre-middle-school-winter-english.html" target="_blank" rel="noopener">
+            <b>예비중 겨울방학 영어, 중1 시험 문법 비중부터 보고 시작하세요</b>
+            <span>시험 분석 · 준비 순서 · 읽으러 가기 →</span>
+          </a>
+          <a class="post" href="https://bothjoshua.com/blog/2026-12-02-small-group-english-early-elementary.html" target="_blank" rel="noopener">
+            <b>초등 저학년 소수정예 영어, 6명 반은 수업이 어떻게 다를까요?</b>
+            <span>수업 이야기 · 다독관 수업 방식 · 읽으러 가기 →</span>
+          </a>
+        </div>
       </div>
-      <a class="btn btn-navy" href="blog/index.html">블로그 바로가기
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-    </header>
+    </div>
 
-    <div class="card-grid card-grid-4">
-      <a class="card blog-card reveal" href="blog/index.html">
-        <span class="blog-cat">시험 분석</span>
-        <h3>중학교 영어 시험,<br>영역별로 뜯어봅니다</h3>
-        <p>학년별 문법·독해·어휘 비중과 준비 순서</p>
-        <span class="blog-more">읽으러 가기 →</span>
-      </a>
-      <a class="card blog-card reveal" href="blog/index.html">
-        <span class="blog-cat">설명회 소식</span>
-        <h3>예비초 · 예비중 ·<br>입시 설명회 이야기</h3>
-        <p>설명회에서 나눈 내용과 다음 일정</p>
-        <span class="blog-more">읽으러 가기 →</span>
-      </a>
-      <a class="card blog-card reveal" href="blog/index.html">
-        <span class="blog-cat">수업 이야기</span>
-        <h3>그림책 스토리텔링부터<br>원서 정독까지</h3>
-        <p>다독관 · 정독관 · 보스조슈아영어학원 수업 현장</p>
-        <span class="blog-more">읽으러 가기 →</span>
-      </a>
-      <a class="card blog-card reveal" href="blog/index.html">
-        <span class="blog-cat">공부법</span>
-        <h3>시험 긴장, 단어 암기,<br>집에서 확인하는 법</h3>
-        <p>학부모님이 궁금해하시는 영어 공부법</p>
-        <span class="blog-more">읽으러 가기 →</span>
-      </a>
+    <div class="kids-banner">
+      <div>
+        <p class="lb">KIDS STORYLAND</p>
+        <h3>초등 기초 영어 독서가 필요하신가요?</h3>
+        <p>그림책 스토리텔링부터 소리 파닉스, 도전 1000권까지. 키즈스토리랜드는 보스조슈아영어의 뿌리가 된 독립 영어교육 브랜드이며, 자체 교재와 학습 앱도 그곳에서 만나실 수 있습니다.</p>
+      </div>
+      <a href="kids.html">키즈스토리랜드 안내 보기 →</a>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-     14) 자주 묻는 질문 (FAQ) — 아코디언
-     ================================================================ -->
-<section class="section section-alt" id="faq" aria-labelledby="faq-title">
-  <div class="container container-narrow">
-    <header class="section-head reveal">
-      <p class="eyebrow">FAQ</p>
-      <h2 class="section-title" id="faq-title">자주 묻는 질문</h2>
-    </header>
-
-    <div class="faq reveal">
-      <div class="faq-item">
-        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">영어를 처음 시작하는 아이도 괜찮을까요?</button></h3>
-        <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-inner">
-          <p>네. 다독관 수업은 그림과 몸짓으로 뜻을 알아차리고, 챈트와 역할놀이로 같은 표현을 여러 번 만나며, 가리키기 → 한 단어 → 짧은 한 문장으로 할 수 있는 만큼 표현하도록 이끕니다.</p>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">레벨테스트는 어떻게 진행되나요? 비용이 있나요?</button></h3>
-        <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-inner">
-          <p>레벨테스트는 무료입니다. 신청 → 영역별 진단(단어 · 문법 · 독해 · 듣기 · 쓰기) → 결과 및 진로 상담 → 맞춤 시작 순서로 진행합니다. 소요 시간: <span class="tbd">[원장님 입력 필요]</span></p>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">한 반 인원은 몇 명인가요?</button></h3>
-        <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-inner">
-          <p>키즈스토리랜드 다독관은 6명 정원 소수정예로 운영합니다. 정독관 · 보스조슈아영어학원 반 정원: <span class="tbd">[원장님 입력 필요]</span></p>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">중학교 내신은 어떻게 대비하나요?</button></h3>
-        <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-inner">
-          <p>인근 중학교 기출을 문법 · 독해 · 어휘 · 의사소통으로 나눠 배점과 출제 특징을 분석하고, 영역별 전략을 세웁니다. 평소 교실이 아닌 곳에서 정해진 시간 안에 실전처럼 모의고사를 치러 시험 긴장도를 낮추고, 셀프 시험지 분석지와 메타노트로 오답을 다시 학습합니다.</p>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">AI 학습은 어떤 방식인가요? 선생님 수업이 줄어드나요?</button></h3>
-        <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-inner">
-          <p>AI는 영역별 레벨 진단, 반복 학습, 에세이 첨삭, 틀린 문제 재학습처럼 개인별 반복이 필요한 부분을 맡습니다. 선생님은 과정이 끝날 때마다 바로 확인하고, 원서 수업 · 발표 · 메타노트 점검을 직접 지도합니다.</p>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">수업 시간표와 교습비는 어떻게 되나요?</button></h3>
-        <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div class="faq-a-inner">
-          <p>2026년 12월 개강 기준: PRIME CLASS 화·목 저녁 7:00~9:00, 예비중 Class 화·목 5시/7시. 초등반은 화·목 또는 수·금 14:00 / 15:30 / 17:10 시간대로 수요 조사 후 편성합니다(확정 아님).</p>
-          <p>교습비: <span class="tbd">[원장님 입력 필요: 교습비 또는 ‘상담 시 안내’]</span></p>
-        </div></div>
-      </div>
+<!-- ================= 상시 상담 전환 배너 ================= -->
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <div>
+      <h2>우리 아이 지금 위치, 무료로 확인해 보세요</h2>
+      <p>신청 → 영역별 진단 → 결과·진로 상담 → 맞춤 시작</p>
+    </div>
+    <div class="cta-right">
+      <p class="telbox">전화 상담<b><a href="tel:0269524413">02-6952-4413</a></b></p>
+      <a class="btn btn-white" href="#consult">무료 레벨테스트 신청</a>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-     15) 상담 신청 폼 (네이비 배경)
-     ※ 화면만 만든 폼입니다. 실제 접수는 아임웹/카페24 폼 또는 구글폼과 연결하세요.
-     ================================================================ -->
-<section class="section section-navy" id="consult" aria-labelledby="consult-title">
-  <div class="container consult">
-    <div class="consult-intro reveal">
-      <p class="eyebrow eyebrow-light">FREE LEVEL TEST</p>
-      <h2 class="section-title" id="consult-title">우리 아이 지금 위치,<br>무료로 확인해 보세요</h2>
-      <p class="consult-lead">신청서를 남겨주시면 레벨테스트 일정을 안내해 드립니다.</p>
-      <ol class="consult-steps">
-        <li><span>1</span>레벨테스트 신청</li>
-        <li><span>2</span>영역별 레벨 진단</li>
-        <li><span>3</span>결과 · 진로 상담</li>
-        <li><span>4</span>우리 아이 맞춤 시작</li>
-      </ol>
-      <a class="consult-tel" href="tel:02-6952-4413">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>
-        <span><small>전화 상담</small>02-6952-4413</span>
-      </a>
+<!-- ================= SECTION 10 · FAQ & 입학 안내 ================= -->
+<section class="sec" id="faq">
+  <div class="wrap faq-grid">
+    <div class="faq">
+      <p class="label">FAQ · ADMISSION</p>
+      <h2>자주 묻는 질문과<br>입학 안내</h2>
+
+      <details class="qa">
+        <summary>AI가 선생님을 대체하나요?</summary>
+        <div class="a">아니요. 수업과 코칭은 선생님이 합니다. AI는 단어 확인, 문장 고치기처럼 매일 반복해야 하는 연습을 돕는 도우미이고, 마지막 확인은 항상 선생님이 합니다.</div>
+      </details>
+      <details class="qa">
+        <summary>몇 학년부터 다닐 수 있나요?</summary>
+        <div class="a">보스조슈아영어학원은 초등 고학년부터 중등까지를 주 대상으로 합니다. 초등 기초 영어 독서가 필요한 경우에는 키즈스토리랜드(다독관·정독관) 과정을 먼저 안내해 드리고, 준비되면 본원 수업으로 이어집니다.</div>
+      </details>
+      <details class="qa">
+        <summary>집에서는 무엇을 하나요?</summary>
+        <div class="a">그날 배운 단어와 예문을 원어민 음성으로 듣고 따라 읽습니다. 짧고 부담 없이, 다음 수업에서 바로 확인할 수 있는 양입니다. 숙제 여부와 내용도 학부모님 휴대폰으로 확인하실 수 있습니다.</div>
+      </details>
+      <details class="qa">
+        <summary>학교 내신 시험도 준비해 주나요?</summary>
+        <div class="a">네. 인근 중학교 기출을 문항 단위로 분석해 시험 범위에 맞춰 준비합니다. 서술형·수행평가와 내신 에세이까지 챙기고, 실전 모의고사와 오답 분석으로 마무리합니다. 학교별 운영 방식은 상담 때 자세히 안내해 드립니다.</div>
+      </details>
+      <details class="qa">
+        <summary>휴대폰 사용이 걱정됩니다.</summary>
+        <div class="a">수업 시간에는 휴대폰을 쓰지 않습니다. 학원에서는 컴퓨터나 태블릿으로 공부하고, 휴대폰은 집에서 듣기 숙제와 학부모님 확인용으로만 사용합니다.</div>
+      </details>
+      <details class="qa">
+        <summary>레벨테스트는 어떻게 진행되고, 비용이 있나요?</summary>
+        <div class="a">레벨테스트는 무료입니다. 신청 → 영역별 진단(단어·문법·독해·듣기·쓰기) → 결과 및 진로 상담 → 맞춤 시작 순서로 진행합니다. 소요 시간은 아이의 학년과 상황에 따라 달라 상담 때 안내해 드립니다.</div>
+      </details>
     </div>
 
-    <form class="card consult-form reveal" id="consult-form" novalidate>
-      <div class="field">
-        <label for="f-name">학생 이름 <span class="req" aria-hidden="true">*</span></label>
-        <input id="f-name" name="name" type="text" autocomplete="off" required placeholder="예) 김보스">
-        <p class="field-error" id="f-name-err"></p>
+    <aside>
+      <div class="enroll">
+        <h3>입학 절차</h3>
+        <ol>
+          <li>무료 레벨테스트 신청<small>전화 또는 아래 온라인 신청서</small></li>
+          <li>영역별 레벨 진단<small>단어·문법·독해·듣기·쓰기를 따로 확인</small></li>
+          <li>결과 · 진로 상담<small>현재 위치와 시작 지점, 학습 계획 안내</small></li>
+          <li>우리 아이 맞춤 시작<small>단계와 반 배정 후 수업 시작</small></li>
+        </ol>
       </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="f-grade">학년 <span class="req" aria-hidden="true">*</span></label>
+      <div class="askbox">
+        <b>상담 시 안내</b>
+        <p>아래 항목은 학원 운영 상황에 따라 달라, 홈페이지에 수치로 고정하지 않고 상담 때 정확히 안내해 드립니다.</p>
+        <ul>
+          <li>레벨테스트 소요 시간</li>
+          <li>반별 정원</li>
+          <li>교습비와 교재비</li>
+          <li>학기 중 운영 시간</li>
+          <li>주차 및 교통 안내</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= SECTION 11 · 상담 신청 & 오시는 길 ================= -->
+<section class="sec sec-soft" id="consult">
+  <div class="wrap consult-grid">
+    <div class="consult">
+      <p class="label">LEVEL TEST &amp; CONSULT</p>
+      <h2>상담과 레벨테스트<br>안내</h2>
+      <p class="lead">
+        신청서를 남겨 주시면 레벨테스트 일정을 안내해 드립니다.
+        레벨테스트는 무료이며, 결과와 함께 아이에게 맞는 시작 순서를 말씀드립니다.
+      </p>
+      <p class="tel-big">전화 상담<b><a href="tel:0269524413">02-6952-4413</a></b></p>
+      <div class="where">
+        <b>오시는 길</b><br>
+        서울 구로구 경인로59길 8 태영프라자 5층 512-1호<br>
+        <span style="color:var(--muted);font-size:12px">공식 연계 센터 · 키즈스토리랜드 위디딧 — 3층 316호(다독관) · 5층 506-1호(정독관)</span>
+        <div class="mapbtns">
+          <a class="btn btn-outline" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C59%EA%B8%B8%208" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="btn btn-outline" href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C59%EA%B8%B8%208" target="_blank" rel="noopener">카카오맵</a>
+          <a class="btn btn-outline" href="https://bothjoshua.com/" target="_blank" rel="noopener">현재 운영 사이트</a>
+        </div>
+      </div>
+    </div>
+
+    <form class="consult-form" id="consult-form" novalidate>
+      <h3>무료 레벨테스트 신청</h3>
+      <div class="f-row">
+        <div>
+          <label for="f-name">학생 이름 <span class="req">*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="off" required placeholder="예) 김보스">
+        </div>
+        <div>
+          <label for="f-grade">학년 <span class="req">*</span></label>
           <select id="f-grade" name="grade" required>
             <option value="">선택해 주세요</option>
             <optgroup label="유아"><option>5세 이하</option><option>6세</option><option>7세</option></optgroup>
             <optgroup label="초등"><option>초1</option><option>초2</option><option>초3</option><option>초4</option><option>초5</option><option>초6</option></optgroup>
             <optgroup label="중등"><option>중1</option><option>중2</option><option>중3</option></optgroup>
             <optgroup label="고등"><option>고1</option><option>고2</option><option>고3</option></optgroup>
+            <option>기타</option>
           </select>
-          <p class="field-error" id="f-grade-err"></p>
-        </div>
-        <div class="field">
-          <label for="f-phone">학부모 연락처 <span class="req" aria-hidden="true">*</span></label>
-          <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="010-0000-0000" maxlength="13">
-          <p class="field-error" id="f-phone-err"></p>
         </div>
       </div>
-      <div class="field">
+      <div class="fs">
+        <label for="f-phone">학부모 연락처 <span class="req">*</span></label>
+        <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="010-0000-0000" maxlength="13">
+      </div>
+      <div class="fs">
         <label for="f-course">관심 과정</label>
         <select id="f-course" name="course">
           <option value="">선택해 주세요</option>
-          <option>키즈스토리랜드 다독관 (그림책·스토리텔링)</option>
-          <option>키즈스토리랜드 정독관 (원서 정독·챕터북)</option>
-          <option>보스조슈아영어학원 (중등 내신·수능)</option>
-          <option>PRIME CLASS (내신·수능 1등급 목표)</option>
-          <option>예비중 Class</option>
+          <option>초등 고학년 과정</option>
+          <option>예비중 과정</option>
+          <option>중등 과정</option>
+          <option>PRIME CLASS</option>
+          <option>영어 원서읽기 연계 과정</option>
+          <option>키즈스토리랜드 (그림책·다독관)</option>
           <option>잘 모르겠어요 (상담 후 결정)</option>
         </select>
       </div>
-      <div class="field">
-        <label for="f-memo">문의 내용 <span class="optional">(선택)</span></label>
-        <textarea id="f-memo" name="memo" rows="3" placeholder="궁금한 점이나 상담 희망 시간을 적어주세요."></textarea>
+      <div class="fs">
+        <label for="f-memo">문의 내용 <span style="color:var(--muted);font-weight:500">(선택)</span></label>
+        <textarea id="f-memo" name="memo" placeholder="궁금한 점이나 상담 희망 시간을 적어 주세요."></textarea>
       </div>
-
       <div class="agree">
-        <label class="checkbox">
-          <input type="checkbox" id="f-agree" name="agree" required>
-          <span>개인정보 수집 · 이용에 동의합니다 <span class="req">(필수)</span></span>
-        </label>
-        <details class="agree-detail">
-          <summary>내용 보기</summary>
-          <ul>
-            <li>수집 항목: 학생 이름, 학년, 학부모 연락처, 관심 과정, 문의 내용</li>
-            <li>이용 목적: 레벨테스트 및 상담 일정 안내</li>
-            <li>보유 기간: <span class="tbd">[원장님 입력 필요: 예) 상담 종료 후 1년]</span></li>
-            <li>동의를 거부할 수 있으며, 거부 시 온라인 상담 신청이 제한됩니다.</li>
-          </ul>
-        </details>
-        <p class="field-error" id="f-agree-err"></p>
-      </div>
-
-      <button type="submit" class="btn btn-gold btn-lg btn-block">무료 레벨테스트 신청하기</button>
-      <p class="form-alt">온라인 신청서로도 접수할 수 있어요 →
-        <a href="https://forms.gle/K9ETZeyU35TpHmWo8" target="_blank" rel="noopener">구글폼 신청<span class="sr-only"> (새 창)</span></a>
-      </p>
-      <p class="form-result" id="form-result" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
-
-<!-- ================================================================
-     16) 오시는 길
-     ================================================================ -->
-<section class="section" id="location" aria-labelledby="location-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow">LOCATION</p>
-      <h2 class="section-title" id="location-title">오시는 길</h2>
-    </header>
-
-    <div class="location">
-      <!-- 입구 사진 + 지도 버튼 (지도 위젯은 사이트 빌더에서 교체 가능) -->
-      <div class="location-photo reveal">
-        <picture>
-          <source srcset="images/entrance2.webp" type="image/webp">
-          <img src="images/entrance2.jpg" alt="태영프라자 5층 512-1호 보스조슈아영어학원 입구" width="1600" height="901" loading="lazy">
-        </picture>
-        <span class="location-pin">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          태영프라자 5층 512-1호
-        </span>
-      </div>
-
-      <div class="card location-info reveal">
-        <dl class="info-list">
-          <div>
-            <dt><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>주소</dt>
-            <dd>서울 구로구 경인로59길 8<br>신도림 태영프라자 5층 512-1호<br><small>연계 센터 · 키즈스토리랜드 위디딧 : 태영프라자 3층 316호(다독관) / 5층 506-1호(정독관)</small></dd>
-          </div>
-          <div>
-            <dt><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>전화</dt>
-            <dd><a href="tel:02-6952-4413" class="link-strong">02-6952-4413</a></dd>
-          </div>
-          <div>
-            <dt><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>운영시간</dt>
-            <dd><span class="tbd">[원장님 입력 필요: 예) 평일 14:00~22:00 / 토요일 상담]</span></dd>
-          </div>
-          <div>
-            <dt><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/></svg>교통·주차</dt>
-            <dd><span class="tbd">[원장님 입력 필요: 가까운 역 출구 · 주차 안내]</span></dd>
-          </div>
-        </dl>
-        <div class="map-buttons">
-          <a class="btn btn-outline" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C59%EA%B8%B8%208" target="_blank" rel="noopener">네이버 지도<span class="sr-only"> (새 창)</span></a>
-          <a class="btn btn-outline" href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C59%EA%B8%B8%208" target="_blank" rel="noopener">카카오맵<span class="sr-only"> (새 창)</span></a>
-          <button class="btn btn-outline" type="button" id="copy-address" data-address="서울 구로구 경인로59길 8 태영프라자 5층 512-1호">주소 복사</button>
+        <input type="checkbox" id="f-agree" name="agree" required>
+        <div class="agree-body">
+          <label for="f-agree">개인정보 수집·이용에 동의합니다 <span class="req">(필수)</span></label>
+          <details class="privacy">
+            <summary>내용 보기</summary>
+            <ul>
+              <li>수집 항목: 학생 이름, 학년, 학부모 연락처, 관심 과정, 문의 내용</li>
+              <li>이용 목적: 레벨테스트 및 상담 일정 안내</li>
+              <li>보유 기간: 상담 종료 후 1년</li>
+              <li>동의를 거부할 수 있으며, 거부 시 온라인 상담 신청이 제한됩니다.</li>
+            </ul>
+          </details>
         </div>
       </div>
-    </div>
+      <button type="submit" class="btn btn-royal" style="width:100%;margin-top:18px">무료 레벨테스트 신청하기</button>
+      <p class="form-result" id="form-result" role="status" aria-live="polite"></p>
+      <p class="form-note">
+        온라인 접수는 기존 구글폼으로도 받고 있습니다 →
+        <a href="https://forms.gle/K9ETZeyU35TpHmWo8" target="_blank" rel="noopener" style="color:var(--royal);font-weight:700">구글폼 신청</a><br>
+        카카오톡 상담은 채널 준비 중입니다. 급하시면 전화 <a href="tel:0269524413" style="color:var(--royal);font-weight:700">02-6952-4413</a>으로 연락 주세요.
+      </p>
+    </form>
   </div>
 </section>
 
 </main>
 
-<!-- ================================================================
-     17) 푸터
-     ================================================================ -->
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <p class="footer-logo">
-        <svg class="footer-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="10" fill="#24365C"/><path d="M10 12.5c3.5-1.2 7-1 10 1v15c-3-2-6.5-2.2-10-1z M30 12.5c-3.5-1.2-7-1-10 1v15c3-2 6.5-2.2 10-1z" fill="none" stroke="#C8A24B" stroke-width="1.8" stroke-linejoin="round"/></svg>
-        <span>보스조슈아영어학원<small>BOTH JOSHUA ENGLISH</small></span>
-      </p>
-      <p class="footer-slogan">그림책 한 권에서 수능 1등급까지</p>
-      <div class="footer-links">
-        <a href="https://blog.naver.com/both2021" target="_blank" rel="noopener">네이버 블로그<span class="sr-only"> (새 창)</span></a>
-        <a href="https://www.instagram.com/bothenglish/" target="_blank" rel="noopener">인스타그램<span class="sr-only"> (새 창)</span></a>
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot">
+    <div class="f-brand">
+      <b>BOTH 보스조슈아영어학원</b>
+      <p>영어를 잘하는 아이에서<br>영어로 결과를 만드는 아이로.</p>
+      <div class="f-links">
+        <a href="https://blog.naver.com/both2021" target="_blank" rel="noopener">네이버 블로그</a>
+        <a href="https://www.instagram.com/bothenglish/" target="_blank" rel="noopener">인스타그램</a>
+        <a href="kids.html">키즈스토리랜드</a>
       </div>
     </div>
-    <address class="footer-info">
-      <p><strong>보스조슈아영어학원</strong> | 서울 구로구 경인로59길 8 태영프라자 5층 512-1호 &nbsp;|&nbsp; 전화 <a href="tel:02-6952-4413">02-6952-4413</a></p>
-      <p>학원등록번호 제5862호 &nbsp;|&nbsp; 대표 원장 김정란(제니퍼)</p>
-      <p>공식 연계 센터 · 키즈스토리랜드 위디딧 &nbsp;|&nbsp; 태영프라자 3층 316호 · 5층 506-1호</p>
-      <p>사업자등록번호 182-93-01467</p>
+    <address>
+      <strong>보스조슈아영어학원</strong> · 서울 구로구 경인로59길 8 태영프라자 5층 512-1호<br>
+      대표 전화 <a href="tel:0269524413">02-6952-4413</a> · 사업자등록번호 182-93-01467 · 학원등록번호 제5862호<br>
+      대표 원장 김정란(제니퍼)<br>
+      공식 연계 센터 · 키즈스토리랜드 위디딧 — 태영프라자 3층 316호 · 5층 506-1호
     </address>
-    <p class="copyright">© <span id="year">2026</span> Both Joshua English. All rights reserved.</p>
+    <p class="copy">© <span id="year">2026</span> BOTH Joshua English.<br>All rights reserved.</p>
   </div>
 </footer>
 
-<!-- 모바일 하단 고정 바 (1200px 미만에서만 보임) -->
-<nav class="mobile-bar" aria-label="빠른 상담">
-  <a href="tel:02-6952-4413">
-    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>
-    전화상담
-  </a>
-  <!-- [원장님 입력 필요: 카카오톡 채널 주소] 예) https://pf.kakao.com/_xxxxx/chat 로 href 교체 -->
-  <a href="#" class="mobile-bar-kakao">
-    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C6.5 4 3 7.3 3 11c0 2.4 1.5 4.4 3.8 5.6L6 20l3.6-2.4c.8.2 1.6.3 2.4.3 5.5 0 9-3.3 9-7s-3.5-6.9-9-6.9z"/></svg>
-    카톡상담
-  </a>
-  <a href="#consult" class="mobile-bar-main">
-    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v5h5"/><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M8.5 13l2 2 4-4"/></svg>
-    레벨테스트
-  </a>
+<!-- 모바일 하단 고정 바 -->
+<nav class="mbar" aria-label="빠른 상담">
+  <div>
+    <a href="tel:0269524413">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1z"/></svg>
+      전화상담
+    </a>
+    <a href="#consult">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C6.5 4 3 7.3 3 11c0 2.4 1.5 4.4 3.8 5.6L6 20l3.6-2.4c.8.2 1.6.3 2.4.3 5.5 0 9-3.3 9-7s-3.5-6.9-9-6.9z"/></svg>
+      카톡상담
+    </a>
+    <a href="#consult" class="m-main">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v5h5"/><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M8.5 13l2 2 4-4"/></svg>
+      레벨테스트
+    </a>
+  </div>
 </nav>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
 
-<script src="js/main.js"></script>
+  document.querySelectorAll('.m-menu a').forEach(function(a){
+    a.addEventListener('click', function(){ a.closest('details').removeAttribute('open'); });
+  });
+
+  var form = document.getElementById('consult-form');
+  var result = document.getElementById('form-result');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('f-name');
+    var grade = document.getElementById('f-grade');
+    var phone = document.getElementById('f-phone');
+    var agree = document.getElementById('f-agree');
+    var bad = null;
+
+    if (!name.value.trim()) bad = name;
+    else if (!grade.value) bad = grade;
+    else if (phone.value.replace(/[^0-9]/g, '').length < 9) bad = phone;
+    else if (!agree.checked) bad = agree;
+
+    if (bad) {
+      result.className = 'form-result err';
+      result.textContent = '필수 항목을 확인해 주세요. (학생 이름·학년·연락처·개인정보 동의)';
+      bad.focus();
+      return;
+    }
+
+    result.className = 'form-result';
+    result.innerHTML = '신청 내용을 확인했습니다. 접수와 일정 안내는 전화 <a href="tel:0269524413" style="color:var(--royal)">02-6952-4413</a> 또는 '
+      + '<a href="https://forms.gle/K9ETZeyU35TpHmWo8" target="_blank" rel="noopener" style="color:var(--royal)">구글폼 신청서</a>로 이어집니다.';
+  });
+
+  var phone = document.getElementById('f-phone');
+  phone.addEventListener('input', function () {
+    var d = phone.value.replace(/[^0-9]/g, '').slice(0, 11);
+    if (d.length > 7) phone.value = d.slice(0,3) + '-' + d.slice(3,7) + '-' + d.slice(7);
+    else if (d.length > 3) phone.value = d.slice(0,3) + '-' + d.slice(3);
+    else phone.value = d;
+  });
+</script>
 </body>
 </html>
