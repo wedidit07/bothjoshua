@@ -281,8 +281,8 @@
   .analysis-body h3{margin:8px 0 14px;font-size:15.5px;font-weight:800;color:var(--navy)}
   .bar{display:flex;align-items:center;gap:10px;margin-top:9px;font-size:12.5px;color:#39434F}
   .bar span:first-child{width:64px;flex:0 0 64px;color:var(--body)}
-  .bar .track{flex:1;height:8px;background:#EDF0F6;border-radius:999px;overflow:hidden}
-  .bar .track i{display:block;height:100%;background:var(--royal);border-radius:999px}
+  .bar .bar-track{display:block;flex:1;padding:0;border:0;height:10px;background:#EDF0F6;border-radius:999px;overflow:hidden}
+  .bar .bar-track i{display:block;height:100%;background:var(--royal);border-radius:999px}
   .bar span:last-child{width:38px;text-align:right;font-weight:800;color:var(--navy)}
   .analysis-body .fine{margin-top:16px;font-size:11px;color:var(--muted);line-height:1.65}
 
@@ -1039,10 +1039,10 @@
       <div class="analysis-body">
         <b>ANALYSIS EXAMPLE</b>
         <h3>중1 · 2026학년도 2학기 중간고사 영역 비중</h3>
-        <p class="bar"><span>문법</span><span class="track"><i style="width:46%"></i></span><span>46%</span></p>
-        <p class="bar"><span>독해</span><span class="track"><i style="width:27%"></i></span><span>27%</span></p>
-        <p class="bar"><span>어휘</span><span class="track"><i style="width:18%"></i></span><span>18%</span></p>
-        <p class="bar"><span>의사소통</span><span class="track"><i style="width:9%"></i></span><span>9%</span></p>
+        <p class="bar"><span>문법</span><span class="bar-track"><i style="width:46%"></i></span><span>46%</span></p>
+        <p class="bar"><span>독해</span><span class="bar-track"><i style="width:27%"></i></span><span>27%</span></p>
+        <p class="bar"><span>어휘</span><span class="bar-track"><i style="width:18%"></i></span><span>18%</span></p>
+        <p class="bar"><span>의사소통</span><span class="bar-track"><i style="width:9%"></i></span><span>9%</span></p>
         <p class="fine">보스조슈아영어학원 자체 분석 기준이며 학교 공식 분류가 아닙니다. 문법·독해·어휘가 100점 중 91점이기 때문에, 문법의 기초 위에 어휘력과 독해력을 함께 쌓습니다.</p>
       </div>
     </aside>
@@ -1208,10 +1208,6 @@
       <p class="label">FAQ · ADMISSION</p>
       <h2>자주 묻는 질문과<br>입학 안내</h2>
 
-      <details class="qa">
-        <summary>AI가 선생님을 대체하나요?</summary>
-        <div class="a">아니요. 가르치고 확인하는 것은 선생님이 직접 합니다. AI는 단어 확인, 문장 고치기처럼 매일 반복해야 하는 연습과 기록을 돕는 도우미이고, 설명을 듣고 이해도를 진단하는 자리에도 선생님이 함께합니다. 마지막 확인은 항상 선생님이 합니다.</div>
-      </details>
       <details class="qa">
         <summary>몇 학년부터 다닐 수 있나요?</summary>
         <div class="a">보스조슈아영어학원은 초등 1학년부터 중등까지를 주 대상으로 합니다. 초1·초2도 아이의 수준에 맞춘 개인별 커리큘럼으로 수업할 수 있습니다. 초등 기초 영어 독서가 필요한 경우에는 키즈스토리랜드(다독관·정독관) 과정을 함께 안내해 드리고, 준비되면 본원 수업으로 이어집니다.</div>
