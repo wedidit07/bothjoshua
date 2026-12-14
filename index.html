@@ -51,9 +51,8 @@
   .site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);
              border-bottom:1px solid var(--line);backdrop-filter:saturate(180%) blur(6px)}
   .head-in{display:flex;align-items:center;gap:26px;height:84px}
-  .brand{display:flex;align-items:baseline;gap:12px;flex:0 0 auto}
-  .brand b{font-size:22px;font-weight:800;letter-spacing:.04em;color:var(--navy)}
-  .brand span{font-size:12.5px;color:var(--body);letter-spacing:.02em}
+  .brand{display:flex;align-items:center;flex:0 0 auto}
+  .brand img{display:block;height:52px;width:auto}
   .nav{margin-left:auto;display:flex;gap:28px;font-size:14px;color:#2D3949;font-weight:500}
   .nav a{padding:6px 0;border-bottom:2px solid transparent}
   .nav a:hover{color:var(--royal);border-bottom-color:var(--royal)}
@@ -243,6 +242,29 @@
   .loop-line em{font-style:normal;color:#B7C1D0;font-size:11px}
   .loop-note{margin-top:16px;font-size:12.5px;color:var(--body)}
 
+  /* feynman */
+  .feyn{margin-top:clamp(46px,5.4vw,68px);background:#fff;border:1px solid var(--line-2);
+        border-radius:12px;padding:clamp(24px,3.4vw,46px);box-shadow:0 10px 26px rgba(13,27,42,.04)}
+  .feyn .label{margin-bottom:12px}
+  .feyn h3{font-size:clamp(20px,2.5vw,27px);font-weight:800;color:var(--navy);line-height:1.42}
+  .feyn-lead{margin-top:14px;font-size:14.5px;color:var(--body);line-height:1.9;max-width:70ch}
+  .feyn-top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+            gap:clamp(22px,3.4vw,46px);margin-top:clamp(26px,3vw,38px);align-items:start}
+  .feyn-body p{font-size:14px;color:var(--body);line-height:1.95}
+  .feyn-body p + p{margin-top:14px}
+  .feyn-body b{color:var(--navy)}
+  .feyn-quote{margin:26px 0 0;padding:20px 24px;background:var(--soft);border-left:3px solid var(--royal);
+              border-radius:0 8px 8px 0;font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.85}
+  .feyn-quote span{display:block;margin-top:9px;font-size:12px;font-weight:600;color:var(--muted)}
+  .feyn-steps{margin-top:clamp(32px,4vw,46px);grid-template-columns:repeat(5,1fr)}
+  .feyn-figs{display:grid;grid-template-columns:.63fr 1fr;gap:clamp(14px,2vw,26px);
+             margin-top:clamp(32px,4vw,46px);align-items:start}
+  .zoom{display:block;margin:0}
+  .zoom a{display:block;border-radius:9px;overflow:hidden;border:1px solid var(--line-2);background:var(--soft)}
+  .zoom img{width:100%;height:auto;display:block}
+  .zoom a:hover{border-color:#B9C4D6}
+  .zoom figcaption{margin-top:9px;font-size:11.5px;color:var(--muted);line-height:1.6}
+
   /* exam */
   .exam{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:clamp(30px,5vw,72px);align-items:start}
   .exam h2{font-size:clamp(25px,3.2vw,34px);font-weight:800;line-height:1.42}
@@ -288,6 +310,11 @@
   .shot figcaption{position:absolute;left:14px;bottom:14px;background:rgba(13,27,42,.86);color:#fff;
                    font-size:11px;font-weight:700;letter-spacing:.06em;padding:7px 13px;border-radius:999px}
   .shot.wide img{aspect-ratio:16/11}
+  .shot-feature{position:relative;margin:0 auto;max-width:1100px;border-radius:10px;overflow:hidden;
+                background:#E8ECF3;box-shadow:0 14px 34px rgba(13,27,42,.10)}
+  .shot-feature img{width:100%;height:auto;display:block}
+  .shot-feature figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,27,42,.86);color:#fff;
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:8px 14px;border-radius:999px}
   .rights{margin-top:16px;font-size:11.5px;color:var(--muted)}
   .seminar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(46px,5vw,64px);
            align-items:start;border-top:1px solid var(--line-2);padding-top:44px}
@@ -384,6 +411,9 @@
   .foot{display:grid;grid-template-columns:1.1fr 1.6fr .8fr;gap:clamp(22px,4vw,48px)}
   .foot b{color:#fff;font-size:13px;letter-spacing:.03em;display:block;margin-bottom:8px}
   .foot .f-brand p{color:#8FA3BC}
+  .foot .f-sym{display:flex;align-items:center;gap:11px;margin-bottom:9px}
+  .foot .f-sym img{height:30px;width:auto}
+  .foot .f-sym b{margin-bottom:0}
   .foot a:hover{color:#9DB8E8}
   .foot .f-links{display:flex;gap:14px;margin-top:12px}
   .foot address{font-style:normal;color:#96AAC4}
@@ -434,7 +464,7 @@
     .track .who{margin-top:0}
     .prog{grid-template-columns:40px 1fr;gap:10px}
     .prog p{grid-column:2}
-    .teach,.seminar,.faq-grid,.consult-grid,.gallery{grid-template-columns:1fr}
+    .teach,.seminar,.faq-grid,.consult-grid,.gallery,.feyn-top,.feyn-figs{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
     .gallery .shot img,.shot.wide img{aspect-ratio:16/10}
     .foot{grid-template-columns:1fr}
@@ -447,8 +477,7 @@
   }
   @media (max-width:640px){
     .head-in{height:68px}
-    .brand b{font-size:19px}
-    .brand span{display:none}
+    .brand img{height:40px}
     .hero h1{font-size:31px}
     .hero-sub{font-size:14.5px}
     .hero-cta .btn{width:100%}
@@ -469,12 +498,12 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="BOTH 보스조슈아영어학원 처음으로">
-      <b>BOTH</b><span>보스조슈아영어학원</span>
+      <img src="images/both-logo.png" alt="BOTH 보스조슈아영어학원" width="480" height="132">
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#brand">브랜드·원장</a>
       <a href="#curriculum">교육과정</a>
-      <a href="#coaching">AI코칭·내신</a>
+      <a href="#coaching">AI학습·밀착케어</a>
       <a href="#contents">조슈아 교재</a>
       <a href="#class">수업현장·상담</a>
     </nav>
@@ -488,7 +517,7 @@
       <div>
         <a href="#brand">브랜드·원장</a>
         <a href="#curriculum">교육과정</a>
-        <a href="#coaching">AI코칭·내신</a>
+        <a href="#coaching">AI학습·밀착케어</a>
         <a href="#contents">조슈아 교재</a>
         <a href="#class">수업현장·상담</a>
         <a href="#faq">입학 안내·FAQ</a>
@@ -620,8 +649,8 @@
       </p>
       <div class="stats">
         <div><b>20년+</b><span>영어교육 경력</span></div>
-        <div><b>5개 과정</b><span>초등 고학년 ~ 중등</span></div>
-        <div><b>7단계</b><span>진단·코칭 학습 루프</span></div>
+        <div><b>5개 과정</b><span>초등 1~6학년 ~ 중등</span></div>
+        <div><b>7단계</b><span>진단·밀착케어 학습 루프</span></div>
       </div>
     </div>
     <figure class="portrait">
@@ -654,7 +683,7 @@
       <article>
         <b>02</b>
         <h3>체계적인 문법과 서술형 학습</h3>
-        <p>문법을 외우지 않고 문장 속에서 이해한 뒤, 내 문장으로 쓰는 것까지 갑니다.</p>
+        <p>문법을 외우지 않고 문장 속에서 이해한 뒤, 내 말로 설명하고 내 문장으로 쓰는 것까지 갑니다.</p>
       </article>
       <article>
         <b>03</b>
@@ -668,8 +697,8 @@
       </article>
       <article>
         <b>05</b>
-        <h3>선생님의 개별 코칭</h3>
-        <p>기록을 바탕으로 방향을 잡고, 막힌 지점을 그 자리에서 짚어 줍니다.</p>
+        <h3>선생님의 1:1 밀착 케어</h3>
+        <p>선생님이 직접 묻고 듣고 가르치며, 막힌 지점을 그 자리에서 끝까지 짚어 줍니다.</p>
       </article>
       <article>
         <b>06</b>
@@ -693,7 +722,7 @@
       <p class="label">CURRICULUM</p>
       <h2>학년과 목적에 맞는 다섯 과정,<br>그리고 영역별 관리</h2>
       <p class="lead">
-        초등 고학년부터 예비중·중등까지, 아이의 지금 위치에서 시작해 내신과 수능으로 이어지는 길을
+        초등 1학년부터 예비중·중등까지, 아이의 지금 위치에서 시작해 내신과 수능으로 이어지는 길을
         안내합니다.
       </p>
     </div>
@@ -701,12 +730,13 @@
     <div class="tracks">
       <article class="track">
         <div>
-          <h3>초등 고학년 과정</h3>
-          <p class="who">초등 고학년</p>
+          <h3>초등 과정</h3>
+          <p class="who">초1 ~ 초6</p>
         </div>
         <p class="goal">원서 정독과 기초 문법으로 중등 영어의 바탕을 만듭니다.</p>
         <p class="detail"><b>수업 내용</b> · 원서 정독 · 기초 문법 · 리딩·단어 습관 · 학교 영어 관리<br>
-          읽는 힘을 먼저 잡고, 문법을 문장 속에서 이해하도록 이끕니다.</p>
+          읽는 힘을 먼저 잡고, 문법을 문장 속에서 이해하도록 이끕니다.
+          초1·초2도 아이의 수준에 맞춘 개인별 커리큘럼으로 시작할 수 있습니다.</p>
       </article>
       <article class="track">
         <div>
@@ -811,39 +841,119 @@
   </div>
 </section>
 
-<!-- ================= SECTION 06 · AI 학습관리와 개별 코칭 ================= -->
+<!-- ================= SECTION 06 · AI 정밀 학습 + 선생님 1:1 밀착 케어 ================= -->
 <section class="sec sec-soft" id="coaching">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">AI COACHING · TEACHING → COACHING</p>
-      <h2>Teaching에서 Coaching으로</h2>
+      <p class="label">AI PRECISE LEARNING · TEACHER 1:1 CARE</p>
+      <h2>AI 정밀 학습 + 선생님 1:1 밀착 케어</h2>
       <p class="lead">
-        AI가 반복과 기록을 맡고, 선생님이 방향과 코칭을 맡습니다.
+        AI가 단어·문법·독해의 반복 학습과 기록, 이해도 진단을 맡습니다.
+        선생님은 그 기록을 보고 아이에게 직접 묻고, 듣고, 가르치며 끝까지 챙깁니다.
         사람이 잘하는 일과 AI가 잘하는 일을 나누니, 아이 한 명에게 쓰는 시간이 더 길어집니다.
       </p>
     </div>
 
     <div class="teach">
       <div class="teach-col teach-ai">
-        <h3>AI SYSTEM</h3>
+        <h3>AI SYSTEM · 반복과 기록</h3>
         <ul>
           <li>영역별 학습 진단</li>
           <li>개인별 반복 학습</li>
           <li>오답 관리 · 틀린 문제 재학습</li>
+          <li>설명을 듣고 이해도 진단</li>
           <li>학습 데이터 기록</li>
           <li>음성 및 학습 결과 확인</li>
         </ul>
       </div>
       <div class="teach-col teach-tc">
-        <h3>TEACHER COACHING</h3>
+        <h3>TEACHER 1:1 CARE · 직접 가르치고 챙깁니다</h3>
         <ul>
-          <li>취약점 분석</li>
+          <li>매일 학습 확인 · 취약점 분석</li>
           <li>개인별 학습 방향 설정</li>
-          <li>문법 및 독해 지도</li>
-          <li>서술형과 영작 피드백</li>
-          <li>학습 동기부여</li>
-          <li>학부모 상담</li>
+          <li>문법 및 독해 직접 지도</li>
+          <li>서술형과 영작 첨삭 · 피드백</li>
+          <li>이해될 때까지 다시 설명</li>
+          <li>학습 동기부여 · 학부모 상담</li>
         </ul>
+      </div>
+    </div>
+
+    <div class="feyn">
+      <p class="label">FEYNMAN COACHING FLOW</p>
+      <h3>파인만 학습법 — 설명하는 순간, 진짜 이해가 시작됩니다</h3>
+      <p class="feyn-lead">
+        아이가 그냥 배우는 것에 그치지 않고, 본인이 아는 것을 자기 언어로 설명할 수 있게 만드는 학습법입니다.
+        설명해 보면 이해한 부분과 막힌 부분이 그 자리에서 드러나고, 선생님은 그걸 듣고 다음 학습을 정합니다.
+      </p>
+
+      <div class="feyn-top">
+        <div class="feyn-body">
+          <p>
+            파인만 학습법은 노벨물리학상을 받은 물리학자 <b>리처드 파인만</b>이 실천한,
+            가장 효과적으로 공부하는 방법입니다. 배운 내용을 내 밝로 쉽게 설명하면서
+            진짜 이해했는지 확인하고, 부족한 부분을 다시 채우는 방식입니다.
+          </p>
+          <p>
+            객관식 문제의 비중은 줄고 서술형·논술형이 늘어나는 지금,
+            설명하지 못하는 지식은 시험장에서 힘을 쓰지 못합니다.
+            그래서 우리는 아이가 이해하면서 공부하도록, 아는 것을 설명하는 훈련을 매일 합니다.
+          </p>
+          <blockquote class="feyn-quote">
+            “이제 객관식 문제는 사라지고, 우리 아이들이 서술형·논술형에 익숙해져야 합니다.
+            자기가 아는 것을 설명하는 것 — 결국 이해하면서 공부하는 것이 아이에게 남는 힘입니다.”
+            <span>제니퍼 원장</span>
+          </blockquote>
+        </div>
+        <figure class="zoom">
+          <a href="images/feynman-intro.jpg" target="_blank" rel="noopener">
+            <img src="images/feynman-intro.jpg" alt="리처드 파인만의 파인만 학습법 소개와 5단계" loading="lazy">
+          </a>
+          <figcaption>리처드 파인만의 파인만 학습법 · 이미지를 누르면 크게 볼 수 있습니다.</figcaption>
+        </figure>
+      </div>
+
+      <div class="steps feyn-steps">
+        <article class="step">
+          <b>STEP 1 · 약 60분</b>
+          <h4>AI 개별학습</h4>
+          <p>영상 학습·개념 정리·문제 풀이로 오늘의 개념을 먼저 익힙니다.</p>
+        </article>
+        <article class="step">
+          <b>STEP 2 · 약 2분</b>
+          <h4>파인만 설명</h4>
+          <p>선생님이 정해진 질문으로 물으면, 아이가 자기 말로 설명합니다.</p>
+        </article>
+        <article class="step">
+          <b>STEP 3 · 약 1분</b>
+          <h4>이해도 진단</h4>
+          <p>설명을 듣고 정확한 이해·부분 이해·개념 미이해를 구분합니다.</p>
+        </article>
+        <article class="step">
+          <b>STEP 4 · 약 2분</b>
+          <h4>짧은 힌트, 다시 설명</h4>
+          <p>막힌 부분에 짧은 힌트를 주고, 아이가 다시 설명합니다.</p>
+        </article>
+        <article class="step step-now">
+          <b>STEP 5 · 약 1~2분</b>
+          <h4>맞춤 재학습 또는 통과</h4>
+          <p>부족하면 그 개념을 AI로 다시 학습하고, 이해했으면 새 문장에 적용해 확인합니다.</p>
+        </article>
+      </div>
+
+      <div class="feyn-figs">
+        <figure class="zoom">
+          <a href="images/feynman-steps.jpg" target="_blank" rel="noopener">
+            <img src="images/feynman-steps.jpg" alt="BOTH JOSHUA ENGLISH 파인만 학습법 5단계 인포그래픽" loading="lazy">
+          </a>
+          <figcaption>파인만 학습법 5단계 · 아이가 선생님이 되어 설명합니다.</figcaption>
+        </figure>
+        <figure class="zoom">
+          <a href="images/feynman-flow.jpg" target="_blank" rel="noopener">
+            <img src="images/feynman-flow.jpg" alt="보스조슈아영어 파인만 진단형 코칭 플로우" loading="lazy">
+          </a>
+          <figcaption>보스조슈아영어 파인만 진단형 코칭 플로우 · 선생님이 직접 묻고 이해도를 진단합니다.</figcaption>
+        </figure>
       </div>
     </div>
 
@@ -863,8 +973,8 @@
         </article>
         <article class="step step-now">
           <b>STEP 3</b>
-          <h4>선생님 1:1 코칭</h4>
-          <p>막힌 곳을 그 자리에서 짚어 주는 시간입니다.</p>
+          <h4>선생님 1:1 밀착 케어</h4>
+          <p>막힌 곳을 그 자리에서 짚어 주고, 이해될 때까지 설명합니다.</p>
         </article>
         <article class="step">
           <b>STEP 4</b>
@@ -880,10 +990,10 @@
     </div>
 
     <div class="loop">
-      <h3>7단계 학습 루프 <span>진단에서 코칭까지, 계속 돌아갑니다</span></h3>
+      <h3>7단계 학습 루프 <span>진단에서 밀착 케어까지, 계속 돌아갑니다</span></h3>
       <div class="loop-line">
         <i>진단</i><em>→</em><i>학습 설계</i><em>→</em><i>학습 실행</i><em>→</em><i>평가</i>
-        <em>→</em><i>오답 분석</i><em>→</em><i>재학습</i><em>→</em><i>개별 코칭</i>
+        <em>→</em><i>오답 분석</i><em>→</em><i>재학습</i><em>→</em><i>1:1 밀착 케어</i>
       </div>
       <p class="loop-note">틀린 것을 그날 끝내지 않고, 잊기 전에 다시 만나게 합니다. 한 달의 기록이 다음 달 학습 설계의 근거가 됩니다.</p>
     </div>
@@ -996,18 +1106,23 @@
       <p class="lead">교실의 구조와 수업 방식, 그리고 설명회에서 학부모님께 직접 말씀드린 내용을 함께 담았습니다.</p>
     </div>
 
+    <figure class="shot-feature">
+      <img src="images/seminar-2.jpg" alt="설명회에서 학습 데이터 화면을 설명하시는 제니퍼 원장" loading="lazy">
+      <figcaption>학부모 설명회 · 학습 데이터 설명</figcaption>
+    </figure>
+
     <div class="gallery">
       <figure class="shot wide">
         <img src="images/seminar-ai.jpg" alt="학부모 설명회에서 AI 시대 영어교육을 강의하시는 제니퍼 원장" loading="lazy">
         <figcaption>학부모 설명회 · AI 시대 강의</figcaption>
       </figure>
       <figure class="shot">
-        <img src="images/seminar-2.jpg" alt="설명회에서 학습 데이터 화면을 설명하시는 제니퍼 원장" loading="lazy">
-        <figcaption>설명회 · 학습 데이터 설명</figcaption>
-      </figure>
-      <figure class="shot">
         <img src="images/seminar-3.jpg" alt="설명회장에서 강의를 듣는 학부모들" loading="lazy">
         <figcaption>설명회 · 학부모님과 함께</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/class-wide.jpg" alt="넓게 본 영어 교실 전경" loading="lazy">
+        <figcaption>수업 공간 · 교실 전경</figcaption>
       </figure>
       <figure class="shot wide">
         <img src="images/class-computer.jpg" alt="모니터와 헤드셋을 갖춘 영어 컴퓨터 교실" loading="lazy">
@@ -1026,8 +1141,8 @@
         <figcaption>수업 장면 · 소수정예 지도</figcaption>
       </figure>
       <figure class="shot">
-        <img src="images/class-coaching.jpg" alt="한 명씩 화면을 짚어 주는 개별 코칭 장면" loading="lazy">
-        <figcaption>수업 장면 · 개별 코칭</figcaption>
+        <img src="images/class-coaching.jpg" alt="한 명씩 화면을 짚어 주는 1:1 밀착 지도 장면" loading="lazy">
+        <figcaption>수업 장면 · 1:1 밀착 지도</figcaption>
       </figure>
       <figure class="shot">
         <img src="images/class-reading.jpg" alt="책을 펼쳐 들고 함께 읽는 다독 수업 장면" loading="lazy">
@@ -1094,11 +1209,11 @@
 
       <details class="qa">
         <summary>AI가 선생님을 대체하나요?</summary>
-        <div class="a">아니요. 수업과 코칭은 선생님이 합니다. AI는 단어 확인, 문장 고치기처럼 매일 반복해야 하는 연습을 돕는 도우미이고, 마지막 확인은 항상 선생님이 합니다.</div>
+        <div class="a">아니요. 가르치고 확인하는 것은 선생님이 직접 합니다. AI는 단어 확인, 문장 고치기처럼 매일 반복해야 하는 연습과 기록을 돕는 도우미이고, 설명을 듣고 이해도를 진단하는 자리에도 선생님이 함께합니다. 마지막 확인은 항상 선생님이 합니다.</div>
       </details>
       <details class="qa">
         <summary>몇 학년부터 다닐 수 있나요?</summary>
-        <div class="a">보스조슈아영어학원은 초등 고학년부터 중등까지를 주 대상으로 합니다. 초등 기초 영어 독서가 필요한 경우에는 키즈스토리랜드(다독관·정독관) 과정을 먼저 안내해 드리고, 준비되면 본원 수업으로 이어집니다.</div>
+        <div class="a">보스조슈아영어학원은 초등 1학년부터 중등까지를 주 대상으로 합니다. 초1·초2도 아이의 수준에 맞춘 개인별 커리큘럼으로 수업할 수 있습니다. 초등 기초 영어 독서가 필요한 경우에는 키즈스토리랜드(다독관·정독관) 과정을 함께 안내해 드리고, 준비되면 본원 수업으로 이어집니다.</div>
       </details>
       <details class="qa">
         <summary>집에서는 무엇을 하나요?</summary>
@@ -1192,7 +1307,7 @@
         <label for="f-course">관심 과정</label>
         <select id="f-course" name="course">
           <option value="">선택해 주세요</option>
-          <option>초등 고학년 과정</option>
+          <option>초등 과정 (초1~초6)</option>
           <option>예비중 과정</option>
           <option>중등 과정</option>
           <option>PRIME CLASS</option>
@@ -1237,7 +1352,10 @@
 <footer>
   <div class="wrap foot">
     <div class="f-brand">
-      <b>BOTH 보스조슈아영어학원</b>
+      <div class="f-sym">
+        <img src="images/both-symbol.png" alt="" width="284" height="244">
+        <b>BOTH 보스조슈아영어학원</b>
+      </div>
       <p>영어를 잘하는 아이에서<br>영어로 결과를 만드는 아이로.</p>
       <div class="f-links">
         <a href="https://blog.naver.com/both2021" target="_blank" rel="noopener">네이버 블로그</a>
