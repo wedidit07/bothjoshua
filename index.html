@@ -302,26 +302,15 @@
   .where b{color:var(--navy)}
   .where .mapbtns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
   .where .mapbtns .btn{padding:12px 16px;font-size:14px;border-radius:5px}
-  form.consult-form{background:#fff;border:1px solid var(--line-2);border-radius:10px;
-                    padding:clamp(24px,3.2vw,36px);box-shadow:0 12px 30px rgba(13,27,42,.05)}
-  form.consult-form h3{font-size:17.5px;font-weight:800;color:var(--navy);margin-bottom:6px}
-  form.consult-form .fs{margin-top:16px}
-  .f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
-  label{display:block;font-size:13px;font-weight:700;letter-spacing:.05em;color:#5E6A7C;margin-bottom:7px}
-  label .req{color:var(--royal)}
-  input,select,textarea{width:100%;padding:14px;border:1px solid #DCE2EC;border-radius:6px;
-    background:#fff;font-family:var(--sans);font-size:15.5px;color:var(--ink)}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--royal);box-shadow:0 0 0 3px rgba(29,78,216,.10)}
-  textarea{min-height:88px;resize:vertical}
-  .agree{margin-top:18px;display:flex;align-items:flex-start;gap:9px;font-size:14px;color:#4F5A69;line-height:1.7}
-  .agree input{width:16px;height:16px;flex:0 0 16px;margin-top:3px}
-  .agree-body label{display:block;margin:0;font-size:14px;font-weight:400;letter-spacing:0;color:#4F5A69;cursor:pointer}
-  .privacy{margin-top:7px;font-size:13px;color:#6D7787}
-  .privacy summary{cursor:pointer;color:#5C6776}
-  .privacy ul{margin:8px 0 0;padding-left:16px;line-height:1.8}
-  .form-note{margin-top:14px;font-size:13px;color:#6D7787;line-height:1.75}
-  .form-result{margin-top:14px;font-size:14.5px;font-weight:700;color:var(--royal)}
-  .form-result.err{color:#C0392B}
+  .apply{background:#fff;border:1px solid var(--line-2);border-radius:10px;
+         padding:clamp(26px,3.6vw,44px);box-shadow:0 12px 30px rgba(13,27,42,.05)}
+  .apply h3{font-size:clamp(21px,2.4vw,25px);font-weight:800;color:var(--navy)}
+  .apply p{margin-top:12px;font-size:16px;color:#455161;line-height:1.85}
+  .apply ul{margin:20px 0 0;padding:18px 20px 18px 38px;background:var(--soft);border-radius:8px;
+            font-size:15.5px;color:#333E4C;line-height:2}
+  .apply .btn{width:100%;margin-top:24px;padding:20px 16px;font-size:17.5px;text-align:center}
+  .apply .form-note{margin-top:16px;font-size:13.5px;color:#6D7787;line-height:1.8}
+  .apply .form-note a{color:var(--royal);font-weight:700}
 
   /* footer */
   footer{background:var(--navy);color:#9AAFC7;font-size:13.5px;padding:48px 0 42px;line-height:1.95}
@@ -434,7 +423,6 @@
     .steps{grid-template-columns:1fr}
     .jcover{grid-template-columns:repeat(2,1fr)}
     .sys{grid-template-columns:1fr}
-    .f-row{grid-template-columns:1fr}
     .stats{gap:18px}
     .exam-list div{grid-template-columns:1fr;gap:4px}
     .keep th,.keep td{padding:14px 12px;font-size:14.5px}
@@ -1017,69 +1005,17 @@
       </div>
     </div>
 
-    <form class="consult-form" id="consult-form" novalidate>
+    <div class="apply">
       <h3>무료 레벨테스트 신청</h3>
-      <div class="f-row">
-        <div>
-          <label for="f-name">학생 이름 <span class="req">*</span></label>
-          <input id="f-name" name="name" type="text" autocomplete="off" required placeholder="예) 김보스">
-        </div>
-        <div>
-          <label for="f-grade">학년 <span class="req">*</span></label>
-          <select id="f-grade" name="grade" required>
-            <option value="">선택해 주세요</option>
-            <optgroup label="유아"><option>5세 이하</option><option>6세</option><option>7세</option></optgroup>
-            <optgroup label="초등"><option>초1</option><option>초2</option><option>초3</option><option>초4</option><option>초5</option><option>초6</option></optgroup>
-            <optgroup label="중등"><option>중1</option><option>중2</option><option>중3</option></optgroup>
-            <optgroup label="고등"><option>고1</option><option>고2</option><option>고3</option></optgroup>
-            <option>기타</option>
-          </select>
-        </div>
-      </div>
-      <div class="fs">
-        <label for="f-phone">학부모 연락처 <span class="req">*</span></label>
-        <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="010-0000-0000" maxlength="13">
-      </div>
-      <div class="fs">
-        <label for="f-course">관심 과정</label>
-        <select id="f-course" name="course">
-          <option value="">선택해 주세요</option>
-          <option>초등 과정 (초1~초6)</option>
-          <option>예비중 과정</option>
-          <option>중등 과정</option>
-          <option>PRIME CLASS</option>
-          <option>영어 원서읽기 연계 과정</option>
-          <option>키즈스토리랜드 (그림책·다독관)</option>
-          <option>잘 모르겠어요 (상담 후 결정)</option>
-        </select>
-      </div>
-      <div class="fs">
-        <label for="f-memo">문의 내용 <span style="color:var(--muted);font-weight:500">(선택)</span></label>
-        <textarea id="f-memo" name="memo" placeholder="궁금한 점이나 상담 희망 시간을 적어 주세요."></textarea>
-      </div>
-      <div class="agree">
-        <input type="checkbox" id="f-agree" name="agree" required>
-        <div class="agree-body">
-          <label for="f-agree">개인정보 수집·이용에 동의합니다 <span class="req">(필수)</span></label>
-          <details class="privacy">
-            <summary>내용 보기</summary>
-            <ul>
-              <li>수집 항목: 학생 이름, 학년, 학부모 연락처, 관심 과정, 문의 내용</li>
-              <li>이용 목적: 레벨테스트 및 상담 일정 안내</li>
-              <li>보유 기간: 상담 종료 후 1년</li>
-              <li>동의를 거부할 수 있으며, 거부 시 온라인 상담 신청이 제한됩니다.</li>
-            </ul>
-          </details>
-        </div>
-      </div>
-      <button type="submit" class="btn btn-royal" style="width:100%;margin-top:18px">무료 레벨테스트 신청하기</button>
-      <p class="form-result" id="form-result" role="status" aria-live="polite"></p>
-      <p class="form-note">
-        온라인 접수는 기존 구글폼으로도 받고 있습니다 →
-        <a href="https://forms.gle/K9ETZeyU35TpHmWo8" target="_blank" rel="noopener" style="color:var(--royal);font-weight:700">구글폼 신청</a><br>
-        카카오톡 상담은 채널 준비 중입니다. 급하시면 전화 <a href="tel:0269524413" style="color:var(--royal);font-weight:700">02-6952-4413</a>으로 연락 주세요.
-      </p>
-    </form>
+      <p>아래 버튼을 누르면 신청서가 열립니다. 작성해 주시면 확인 후 상담 일정을 안내해 드립니다.</p>
+      <ul>
+        <li>학생 이름 · 학교 · 학년</li>
+        <li>학부모 연락처</li>
+        <li>영어 학습에서 가장 고민되는 부분</li>
+      </ul>
+      <a class="btn btn-royal" href="https://forms.gle/K9ETZeyU35TpHmWo8" target="_blank" rel="noopener">무료 레벨테스트 신청서 작성하기</a>
+      <p class="form-note">신청서는 구글폼으로 열립니다. 급하시면 전화 <a href="tel:0269524413">02-6952-4413</a>으로 연락 주세요.<br>카카오톡 상담은 채널 준비 중입니다.</p>
+    </div>
   </div>
 </section>
 
@@ -1135,41 +1071,6 @@
     a.addEventListener('click', function(){ a.closest('details').removeAttribute('open'); });
   });
 
-  var form = document.getElementById('consult-form');
-  var result = document.getElementById('form-result');
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = document.getElementById('f-name');
-    var grade = document.getElementById('f-grade');
-    var phone = document.getElementById('f-phone');
-    var agree = document.getElementById('f-agree');
-    var bad = null;
-
-    if (!name.value.trim()) bad = name;
-    else if (!grade.value) bad = grade;
-    else if (phone.value.replace(/[^0-9]/g, '').length < 9) bad = phone;
-    else if (!agree.checked) bad = agree;
-
-    if (bad) {
-      result.className = 'form-result err';
-      result.textContent = '필수 항목을 확인해 주세요. (학생 이름·학년·연락처·개인정보 동의)';
-      bad.focus();
-      return;
-    }
-
-    result.className = 'form-result';
-    result.innerHTML = '신청 내용을 확인했습니다. 접수와 일정 안내는 전화 <a href="tel:0269524413" style="color:var(--royal)">02-6952-4413</a> 또는 '
-      + '<a href="https://forms.gle/K9ETZeyU35TpHmWo8" target="_blank" rel="noopener" style="color:var(--royal)">구글폼 신청서</a>로 이어집니다.';
-  });
-
-  var phone = document.getElementById('f-phone');
-  phone.addEventListener('input', function () {
-    var d = phone.value.replace(/[^0-9]/g, '').slice(0, 11);
-    if (d.length > 7) phone.value = d.slice(0,3) + '-' + d.slice(3,7) + '-' + d.slice(7);
-    else if (d.length > 3) phone.value = d.slice(0,3) + '-' + d.slice(3);
-    else phone.value = d;
-  });
 </script>
 </body>
 </html>
